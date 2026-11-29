@@ -1,5 +1,7 @@
 # Sprint 4 Planning ve açılış kaydım
 
+Aşağıdaki 27 Kasım bölümü açılış geçmişidir. Güncel değişiklik kaydı belgenin sonundadır.
+
 Mert Seçkin — 27 Kasım 2026
 
 | Alan | Kayıt |
@@ -47,3 +49,21 @@ US-20 (KKY-18, 5 SP) ve kopya KKY-30 aktif sprint dışında. US-20’nin devir/
 1. Çıktı kabul kriterlerini ve kaydedilen PO kararlarını karşılar.
 2. Başka bir üye inceler; bulgular düzeltilir ve kontrol sonucu yazılır.
 3. PR onaylanıp birleşir; Jira’da çıktı, kontrol ve kabul bağlantısı yer alır.
+
+
+## 29 Kasım kapsam ve takip güncellemem
+
+US-20, Enes tarafından yeniden Sprint 4’e eklendi. Jira’da güncel toplam 6 Story / 21 SP + 3 bug = 9 iş, Enes’in yükü 15 SP. PO Kübra’nın kapsam kararı ve Eray/Enes devir teyidi henüz kaydedilmedi; atama değiştirilmedi. Açılıştaki 8 iş/16 SP toplamını değiştirmedim. US-20 başlangıç/bitişini 27 Kasım–11 Aralık’a eşitledim; bu tarih düzeltmesi kapsam onayı değildir.
+
+KKY-30, Enes’in #66 teyidi ve KKY-26 clone bağlantısı kontrol edilerek kopya gerekçesiyle sprint dışında kapatıldı. Asıl teslim KKY-26 üzerinden takip ediliyor.
+
+| Üye | Güncel kapasite veya tahmin | Kayıt durumu |
+|---|---|---|
+| Mert | 6 saat kalan iş yükü tahmini | 29 Kasım planlama tahmini; gerçekleşen süre değil. KKY-29 düzeltme/yeniden kontrolü için yaklaşık 1 saat dahil. |
+| Kübra | 8 saat | Raporda 27 Kasım teyidi var; 11 Aralık dönemini kapsaması netleştirilecek. |
+| Eray | 6 saat önceki kayıt | Yeni dönem teyidi bekleniyor. |
+| Esat | | Kapasite ve KKY-27 bug eforu bekleniyor. |
+| Kadir | | Kapasite ve KKY-28 bug eforu bekleniyor. |
+| Enes | 12 saat | Ortak raporda 28 Kasım teyidi var. |
+
+R09 açılış skoru 12 korunuyor; US-20 eklenmesiyle yük artışı ve kapasite ekipçe yeniden değerlendirilecek. Öncelik sırası önceki PO kararına göre korunuyor, US-20 en düşük öncelikte. Ürün kabulü ve kapsam kararını Kübra kaydedecek.
