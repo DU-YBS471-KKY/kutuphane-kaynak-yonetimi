@@ -1,6 +1,6 @@
 # Sprint 4 Daily Standup
 
-Takip Mert Seçkin. Sprint 27 Kasım 23.09–11 Aralık 23.55 aralığında aktif. Ortak rapordaki mevcut üye kayıtlarını korudum; 29 Kasım kendi çalışma kaydımı ekledim. Herkes kendi gerçek çalışmasını yazar; boş alanlar tamamlanmış çalışma veya çalışılmadığına dair beyan sayılmaz.
+Takip Mert Seçkin. Sprint 27 Kasım 23.09–11 Aralık 23.55 aralığında aktif. Mevcut üye kayıtları korundu; 29 Kasım kendi satırıma Slack teyitlerini doğrulayıp eski devir notlarını düzelttiğimi ekledim. Herkes kendi gerçek çalışmasını kaydeder.
 
 | Tarih | Üye | Dün ne yaptım | Bugünkü çalışma | Engel |
 | :---- | :---- | :---- | :---- | :---- |
@@ -18,7 +18,7 @@ Takip Mert Seçkin. Sprint 27 Kasım 23.09–11 Aralık 23.55 aralığında akti
 |  | Enes | PR #63 atama ve Sprint 4 kapsam teyidini tamamladım.  | US-18–21 ekran/akış taslakları ve kontrol senaryolarını PR #63 dalına commit ettim; Jira'da US-18 (KKY-16) kartını Devam Ediyor durumuna alıp yorum kaydını ekledim.  | Yok |
 | 29.11.2026 | Eray |  |  |  |
 |  | Esat |  |  |  |
-|  | Mert |  | Jira, Trello ve PR’ları kontrol ettim. US-20 tarihlerini eşitledim, kapsam değişikliğini kaydettim ve KKY-30 kopyasını kapattım. Raporu güncelledim. PR #67/68’i Esat’a, #69’u Eray’a, #70 ve #66’yı Kübra’ya incelemeye gönderdim; bulgularımı ilgili PR’lara yazdım. | Yok. |
+|  | Mert |  | Jira, Trello ve PR’ları kontrol ettim. US-20 tarihlerini eşitledim, kapsam değişikliğini kaydettim ve KKY-30 kopyasını kapattım. Raporu güncelledim. PR #67/68’i Esat’a, #69’u Eray’a, #70 ve #66’yı Kübra’ya incelemeye gönderdim; bulgularımı ilgili PR’lara yazdım. Slack’teki 27 Kasım Eray/Enes teyitlerini doğrulayıp eski devir bekleme notlarını düzelttim. | Yok. |
 |  | Kübra |  |  |  |
 |  | Kadir |  |  |  |
 |  | Enes |  |  |  |
