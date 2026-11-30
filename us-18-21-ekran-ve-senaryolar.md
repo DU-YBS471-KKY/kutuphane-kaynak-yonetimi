@@ -76,22 +76,22 @@
 
 ---
 
-# US-21: Kitap Detayından Güvenli Sosyal Medya Paylaşımı (Kriz Değişikliği) — Ekran/Akış ve Kontrol Senaryoları
+## 4. US-21: Kitap Detayından Güvenli Sosyal Medya Paylaşımı (Kriz Değişikliği) — Ekran/Akış ve Kontrol Senaryoları
 
-**Jira Kodu:** KKY-26 | **Sorumlu:** Enes Ulutaş | **Story Point:** 2 | **Sprint:** KKY Sprint 4
+**Jira Kodu:** KKY-26 | **Üst Öğe / Epic:** KKY-14 Ceza ve Rapor | **Sorumlu:** Enes Ulutaş | **Story Points:** 2 | **Sprint:** KKY Sprint 4
 
-## Ekran ve Akış Taslağı
-- **İlgili Ekran / Modül:** Kitap Detay Ekranı — Sınırlı Paylaşım Onay Akışı
-- **Görünen / İşlenen Alanlar:**
-  - `Paylaş` aksiyonu
-  - Paylaşım onay adımı / penceresi
-  - Kapsam içi veriler: Yalnızca kitap adı ve yazar bilgisi
-  - Kapsam dışı / aktarılmayanlar: Sosyal medya hesabı bağlama ekranı yok; öğrenci bilgisi veya ödünç geçmişi aktarılmaz
-- **Akış Adımları:**
-  1. Kullanıcı kitap detay ekranında `Paylaş` aksiyonunu tetikler.
-  2. Paylaşım öncesinde kullanıcıdan açık onay alınır.
-  3. Onay verildiğinde yalnızca kitap adı ve yazar bilgisi paylaşılır; sosyal medya hesabı bağlama yapılmaz ve kişisel veri / ödünç geçmişi aktarılmaz.
+### 4.1 Ekran ve Akış Taslağı
+* **Sayfa / Ekran Adı:** Kitap Detay Ekranı — Sınırlı Paylaşım Onay Akışı
+* **Görünüm / İşlem Alanları:**
+  * "Paylaş" aksiyonu
+  * Paylaşım onay adımı / penceresi
+  * Kapsam içi veriler: Yalnızca **Kitap Adı** ve **Yazar** bilgisi
+  * Kapsam dışı / aktarılmayanlar: Sosyal medya hesabı bağlama ekranı yok; öğrenci bilgisi veya ödünç geçmişi aktarılmaz
+* **Akış Adımları:**
+  1. Kullanıcı kitap detay ekranında "Paylaş" aksiyonunu tetikler.
+  2. Sistem paylaşım öncesinde kullanıcıdan açık onay alır.
+  3. Onay verildiğinde yalnızca **Kitap Adı** ve **Yazar** bilgisi paylaşılır; sosyal medya hesabı bağlama yapılmaz ve kişisel veri / ödünç geçmişi aktarılmaz.
 
-## Kontrol Senaryoları
-- **KS-21.1 (Açık Onay ve Sınırlı Veri):** Paylaşım öncesi açık onay alındığı ve yalnızca kitap adı ile yazar bilgisinin aktarıldığı kontrol edilir.
-- **KS-21.2 (Kişisel Veri ve Harici Hesap Koruması):** Öğrenci bilgisi veya ödünç geçmişinin paylaşılmadığı ve harici sosyal medya hesabı bağlama ekranının bulunmadığı doğrulanır.
+### 4.2 Kontrol Senaryoları
+* **KS-21.1 (Açık Onay ve Sınırlı Veri):** Paylaşım öncesi açık onay alındığı ve yalnızca kitap adı ile yazar bilgisinin aktarıldığı kontrol edilir.
+* **KS-21.2 (Kapsam Dışı Alanlar):** Öğrenci bilgisi veya ödünç geçmişinin paylaşılmadığı ve harici sosyal medya hesabı bağlama ekranının bulunmadığı doğrulanır.
