@@ -65,7 +65,7 @@ Sistem yöneticisi (admin) olarak, aylık en çok ödünç alınan kitapların r
 
 **Jira Kodu:** [KKY-26](https://dagdelen41.atlassian.net/browse/KKY-26)  
 **Sorumlu:** Enes Ulutaş  
-**Epic:** Kriz / Değişiklik Yönetimi  
+**Epic:** KKY-14 Ceza ve Rapor 
 **Story Point:** 2 | **Sprint:** KKY Sprint 4  
 
 ## Kullanıcı Hikayesi
