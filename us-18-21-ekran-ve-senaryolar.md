@@ -76,7 +76,7 @@
 
 ---
 
-## 4. US-21: Kitap Detayından Güvenli Sosyal Medya Paylaşımı (Kriz Değişikliği) — Ekran/Akış ve Kontrol Senaryoları
+## 4. US-21: Kitap Detayından Güvenli Sosyal Medya Paylaşımı  — Ekran/Akış ve Kontrol Senaryoları
 
 **Jira Kodu:** KKY-26 | **Üst Öğe / Epic:** KKY-14 Ceza ve Rapor | **Sorumlu:** Enes Ulutaş | **Story Points:** 2 | **Sprint:** KKY Sprint 4
 
