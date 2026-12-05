@@ -5,7 +5,7 @@
 * **Jira Kodu:** [KKY-18](https://duybs471.atlassian.net/browse/KKY-18)
 * **Sorumlu:** Enes Ulutaş
 * **Üst Öğe / Epic:** KKY-14 Ceza ve Rapor
-* **Story Points:** 5| **Sprint:** KKY Sprint 4
+* **Story Points:** 5 | **Sprint:** KKY Sprint 4
 
 ### Kullanıcı Hikayesi
 Kütüphane görevlisi olarak, iade tarihi geçen kitaplar için gecikme cezasının otomatik hesaplanmasını istiyorum; böylece cezaları elle hesaplamak zorunda kalmayayım.
