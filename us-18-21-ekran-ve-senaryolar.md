@@ -4,7 +4,7 @@
 
 ## 1. US-18: Geciken Her Gün İçin Otomatik Ceza Hesabı – Ekran/Akış ve Kontrol Senaryoları
 
-**Jira Kodu:** KKY-18 | **Sorumlu:** Enes Ulutaş | **Story Points:** 3 | **Sprint:** KKY Sprint 4
+**Jira Kodu:** KKY-18 | **Üst Öğe / Epic:** KKY-14 Ceza ve Rapor | **Sorumlu:** Enes Ulutaş | **Story Points:** 5 | **Sprint:** KKY Sprint 4
 
 ### 1.1 Ekran ve Akış Taslağı
 * **Sayfa / Ekran Adı:** Ödünç İade / İade İşlemleri ve Gecikme Cezası Hesaplama Akışı
@@ -30,7 +30,7 @@
 
 ## 2. US-19: Görevli Ceza Tahsilatı ve Makbuz Kaydı – Ekran/Akış ve Kontrol Senaryoları
 
-**Jira Kodu:** KKY-17 | **Sorumlu:** Enes Ulutaş | **Story Points:** 3 | **Sprint:** KKY Sprint 4
+**Jira Kodu:** KKY-17 | **Üst Öğe / Epic:** KKY-14 Ceza ve Rapor | **Sorumlu:** Enes Ulutaş | **Story Points:** 3 | **Sprint:** KKY Sprint 4
 
 ### 2.1 Ekran ve Akış Taslağı
 * **Sayfa / Ekran Adı:** Görevli Ceza Tahsilat ve Makbuz Kaydı Ekranı / Yeni Ödünç Uyarı Kontrol Akışı
@@ -53,7 +53,7 @@
 
 ## 3. US-20: Admin Aylık En Çok Okunanlar Raporu – Ekran/Akış ve Kontrol Senaryoları
 
-**Jira Kodu:** KKY-16 | **Sorumlu:** Enes Ulutaş | **Story Points:** 5 | **Sprint:** KKY Sprint 4
+**Jira Kodu:** KKY-16 | **Üst Öğe / Epic:** KKY-14 Ceza ve Rapor | **Sorumlu:** Enes Ulutaş | **Story Points:** 5 | **Sprint:** KKY Sprint 4
 
 ### 3.1 Ekran ve Akış Taslağı
 * **Sayfa / Ekran Adı:** `"Admin"` Yöneticisi (Görevli) Aylık En Çok Okunanlar Rapor Ekranı
