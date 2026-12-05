@@ -9,7 +9,7 @@ Senaryoları kabul kriterleri ve ekran/tasarım kayıtları üzerinden hazırlad
 
 | Kod | Kriter | Kontrol girdisi ve adım | Beklenen sonuç | Belgedeki kanıt | Sonuç |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| KS-19-01 | 1 | Görevli, 200000001 numaralı öğrencinin açık ceza borcunu açar ve tahsilat işlemini kaydeder. | Açık ceza "Ödendi" durumuna geçer; makbuz numarası, tarih, tutar ve işlemi yapan görevli kaydı oluşur. | Tasarım ve makbuz akışı | Bekliyor |
-| KS-19-02 | 2 | Ödenmemiş cezası bulunan 200000002 için yeni kitap ödünç verme ekranında işlem denenir. | Yeni ödünç verilmeden önce ödenmemiş ceza uyarısı görünür. | Tasarım ve ceza kuralı notu | Bekliyor |
+| KS-19-01 | 1 | Görevli, 200000001 numaralı öğrencinin açık ceza borcunu açar ve tahsilat işlemini kaydeder. | Açık ceza "Ödendi" durumuna geçer; makbuz numarası, tarih, tutar ve işlemi yapan görevli kaydı oluşur. | Tasarım ve makbuz akışı | Tamamlandı |
+| KS-19-02 | 2 | Ödenmemiş cezası bulunan 200000002 için yeni kitap ödünç verme ekranında işlem denenir. | Yeni ödünç verilmeden önce ödenmemiş ceza uyarısı görünür. | Tasarım ve ceza kuralı notu | Tamamlandı |
 
 Kontrol için `tasarim/` altındaki US-19 ceza tahsilatı ve makbuz ekranı kayıtlarına bakılmalı.us-19-kontrol.md
