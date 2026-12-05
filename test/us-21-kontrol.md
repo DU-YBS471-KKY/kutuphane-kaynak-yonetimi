@@ -9,8 +9,7 @@ Senaryoları kabul kriterleri ve paylaşım ekranı/tasarım kayıtları üzerin
 
 | Kod | Kriter | Kontrol girdisi ve adım | Beklenen sonuç | Belgedeki kanıt | Sonuç |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| KS-21-01 | 1 | 200000001 numaralı kullanıcı kitap detay ekranında Paylaş seçeneğine tıklar ve açık onay ekranında paylaşımı onaylar. | Açık onay alındıktan sonra paylaşım işlemi ilerler; onay verilmezse paylaşım yapılmaz. | Tasarım ve paylaşım akışı | Bekliyor |
-| KS-21-02 | 2 | Onaylanan paylaşım içeriğinde hangi alanların yer aldığı kontrol edilir. | Yalnızca kitap adı ve yazar bilgisi paylaşılır; öğrenci bilgisi veya ödünç geçmişi aktarılmaz. | Tasarım ve veri kapsamı | Bekliyor |
-| KS-21-03 | 3 | Uygulamada harici sosyal medya hesabı bağlama ekranı veya bağlantısı olup olmadığı kontrol edilir. | Harici sosyal medya hesabı bağlama ekranı bulunmaz. | Tasarım ve kapsam notu | Bekliyor |
-
+| KS-21-01 | 1 | 200000001 numaralı kullanıcı kitap detay ekranında Paylaş seçeneğine tıklar ve açık onay ekranında paylaşımı onaylar. | Açık onay alındıktan sonra paylaşım işlemi ilerler; onay verilmezse paylaşım yapılmaz. | Tasarım ve paylaşım akışı | Devam Ediyor  |
+| KS-21-02 | 2 | Onaylanan paylaşım içeriğinde hangi alanların yer aldığı kontrol edilir. | Yalnızca kitap adı ve yazar bilgisi paylaşılır; öğrenci bilgisi veya ödünç geçmişi aktarılmaz. | Tasarım ve veri kapsamı | Devam Ediyor  |
+| KS-21-03 | 3 | Uygulamada harici sosyal medya hesabı bağlama ekranı veya bağlantısı olup olmadığı kontrol edilir. | Harici sosyal medya hesabı bağlama ekranı bulunmaz. | Tasarım ve kapsam notu | Devam Ediyor 
 Kontrol için `tasarim/` ve `docs/` altındaki US-21 paylaşım ekranı kayıtlarına bakılmalı.
