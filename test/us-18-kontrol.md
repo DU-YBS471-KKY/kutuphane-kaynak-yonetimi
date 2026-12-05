@@ -9,8 +9,8 @@ Senaryoları kabul kriterleri ve ekran/tasarım kayıtları üzerinden hazırlad
 
 | Kod | Kriter | Kontrol girdisi ve adım | Beklenen sonuç | Belgedeki kanıt | Sonuç |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| KS-18-01 | 1 | 05.12.2026 tarihinde son iade tarihi 30.11.2026 olan Örnek Kitap A için ceza hesabı kontrol edilir; öğrencinin doğrudan kendi adına kayıtlı olmayan dolaylı kitap ödünç/iade kayıtları da incelenir. | Gecikme süresi ve günlük ceza tutarı doğru hesaplanır; kendi adına doğrudan kayıtlı olmayan dolaylı kitap kayıtları bu hesaba dahil edilmez. | Tasarım ve ceza hesabı notu | Bekliyor |
-| KS-18-02 | 2 | 20.11.2026'da alınıp 04.12.2026'da iade edilen Örnek Kitap B kaydı incelenir. | Süresinde iade edildiği için gecikme cezası oluşmaz. | Tasarım ve ceza hesabı notu | Bekliyor |
-| KS-18-03 | 3 | İade edilmiş ve ödenmiş/kapanmış ya da iade tutarı sıfır olan kayıtlar kontrol edilir. | Ceza tutarı netleşir; iade tutarı sıfır olan veya kapalı kayıtlarda bakiye borç görünmez. | Tasarım ve ceza hesabı notu | Bekliyor |
+| KS-18-01 | 1 | 05.12.2026 tarihinde son iade tarihi 30.11.2026 olan Örnek Kitap A için ceza hesabı kontrol edilir; öğrencinin doğrudan kendi adına kayıtlı olmayan dolaylı kitap ödünç/iade kayıtları da incelenir. | Gecikme süresi ve günlük ceza tutarı doğru hesaplanır; kendi adına doğrudan kayıtlı olmayan dolaylı kitap kayıtları bu hesaba dahil edilmez. | Tasarım ve ceza hesabı notu | Tamamlandı |
+| KS-18-02 | 2 | 20.11.2026'da alınıp 04.12.2026'da iade edilen Örnek Kitap B kaydı incelenir. | Süresinde iade edildiği için gecikme cezası oluşmaz. | Tasarım ve ceza hesabı notu |Tamamlandı|
+| KS-18-03 | 3 | İade edilmiş ve ödenmiş/kapanmış ya da iade tutarı sıfır olan kayıtlar kontrol edilir. | Ceza tutarı netleşir; iade tutarı sıfır olan veya kapalı kayıtlarda bakiye borç görünmez. | Tasarım ve ceza hesabı notu | Tamamlandı|
 
 Kontrol için `tasarim/` ve `docs/` altındaki US-18 ceza hesabı kayıtlarına bakılmalı.
