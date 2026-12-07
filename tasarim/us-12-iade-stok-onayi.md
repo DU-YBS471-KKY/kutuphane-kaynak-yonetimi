@@ -128,7 +128,8 @@ Mert Seçkin — 25 Kasım 2026, Sprint 4 hazırlığı
 
 Öğrenci listesini yenilediğinde kapanan ödünç kaydı Aktif sekmesinde bulunmaz. Aynı kayıt, iade tarihi ve "İade edildi" durumuyla Geçmiş sekmesinde bir kez görünür. Bu geçiş kopya Müsait, Bakımda veya Rezerve olduğunda da geçerlidir. Kopyanın stok durumu ile öğrencinin ödünç kaydının durumu ayrı değerlendirilir.
 
-Kontrol kaydı: [KKY-29 iade ve liste senaryoları](../test/kky-29-iade-liste-kontrol.md). Bu bölüm ders kapsamındaki belge ve akış düzeltmesidir; bağımsız kontrol bekleniyor.
+Kontrol kaydı: [KKY-29 iade ve liste senaryoları](../test/kky-29-iade-liste-kontrol.md). Bu bölüm ders kapsamındaki belge ve akış düzeltmesidir. Kübra Şen, 5 Aralık’ta I02/I03/I05 ve KKY-29 eki üzerinden beş senaryoyu uyumlu buldu ve PO kabulünü Jira’ya yazdı. Onun sonuç ve kabul kaydını Mert Seçkin olarak 7 Aralık’ta bu eke aktardım. Bağımsız kontrol beklenmiyor; çalışan uygulamada test yapılmadı. [5 Aralık kontrol ve kabul kaydı](https://dagdelen41.atlassian.net/browse/KKY-29).
 
 [Kontrol senaryoları](../test/us-12-kontrol.md) · [Gereksinimler](../docs/gereksinimler/kadir-us-11-13-hazirlik.md)
+
 
