@@ -1,6 +1,6 @@
 # Sprint 4 Daily Standup
 
-Mert Seçkin — 5 Aralık 2026. Sprint 4 ara kaydı; kapanış raporu değildir.
+Mert Seçkin — 7 Aralık 2026. Sprint 4 ara kaydı; sprint kapanış raporu değildir.
 
 | Sprint | Sprint 4 |
 | :---- | :---- |
@@ -47,37 +47,37 @@ Daily 27 Kasım–11 Aralık aralığında yazılı tutulur. Herkes kendi çalı
 |  | Mert |  | Projede çalışmadım. | Yok. |
 |  | Kübra |  |  |  |
 |  | Kadir |  |  |  |
-|  | Enes |  |  |  |
+|  | Enes |  | Projede çalışmadım. | Yok |
 | 03.12.2026 | Eray |  |  |  |
 |  | Esat |  |  |  |
 |  | Mert |  | Jira, Trello, PR’lar ve ortak raporu kontrol ettim. Onayların güncel durumunu ve dal sayısını karşılaştırdım; hocanın az sayıda, işe göre adlandırılmış dal beklentisine göre bekleyen işleri belirledim. | Yok. |
 |  | Kübra |  |  |  |
 |  | Kadir |  |  |  |
-|  | Enes |  |  |  |
+|  | Enes | Projede çalışmadım. | Projede çalışmadım. | Yok |
 | 04.12.2026 | Eray |  |  |  |
 |  | Esat |  |  |  |
 |  | Mert |  | Projede çalışmadım. | Yok. |
 |  | Kübra |  |  |  |
 |  | Kadir |  |  |  |
-|  | Enes |  |  |  |
+|  | Enes | Projede çalışmadım. | PR #63 (`enes-us-18-21-hazirlik.md`) ve PR #70 kapsamındaki US-18–US-21 gereksinim, iş kuralı, ekran akışı ve kontrol senaryoları ile PO/SM inceleme notlarını inceledim; öncelik sırasına (`US-18 -> US-19 -> US-21 -> US-20`) göre düzeltme planını netleştirdim.  | Yok |
 | 05.12.2026 | Eray |  |  |  |
 |  | Esat |  |  |  |
 |  | Mert |  | #71 PO kaydını ve KKY-28’in dört senaryosunu bağımsız inceledim, açık bulgu görmedim ve onayladım. #61/#62/#64/#65/#66/#71/#72’yi develop’a birleştirdim; günlük, ortak rapor ve takip kayıtlarını güncelledim. | Yok. |
-|  | Kübra |  |  |  |
+|  | Kübra |  | KKY-29'un beş senaryosunu bağımsız kontrol ettim; hepsi uyumlu. KKY-28 ve KKY-29'un ürün kabulünü Jira'ya yazdım. US-16/17 için senaryo sonuçları girilmediğinden kabulü bekletip Kadir'den sonuç istedim. PR #73'ü inceleyip onayladım. | Yok. |
 |  | Kadir |  |  |  |
-|  | Enes |  |  |  |
+|  | Enes | PR #63 ve PR #70 kapsamındaki gereksinim, ekran/akış ve kontrol senaryosu inceleme notlarını değerlendirip düzenleme planını netleştirdim.  | `docs/gereksinimler/enes-us-18-21-hazirlik.md` dosyasında Jira bağlantılarını `dagdelen41` olarak güncelledim, açılış (`8 iş / 16 SP`) ve güncel (`9 iş / 21 SP`) kapsam ile öncelik sırasını (`US-18 -> US-19 -> US-21 -> US-20`) ekledim, US-18 ve US-21 kriter ifadelerini netleştirdim; kök dizindeki fazla dosyayı temizleyip `test/` altındaki `us-18-kontrol.md` .. `us-21-kontrol.md` dosyalarını güncelledim ve PR #70'i yalnızca US-21 ile sınırlandırdım. US-18 (`KKY-16`) ve US-19 (`KKY-17`) kartlarını Jira, Trello ve kontrol dosyalarında `Tamamlandı` durumuna aldım; US-20 ve US-21 kontrol dosyalarını da güncel duruma getirdim.  | Yok |
 | 06.12.2026 | Eray |  |  |  |
 |  | Esat |  |  |  |
-|  | Mert |  |  |  |
+|  | Mert |  | Projede çalışmadım. | Yok. |
 |  | Kübra |  |  |  |
 |  | Kadir |  |  |  |
-|  | Enes |  |  |  |
+|  | Enes | `docs/gereksinimler/enes-us-18-21-hazirlik.md` ve `test/us-18-kontrol.md` .. `us-21-kontrol.md` dosyalarını güncelledim, PR #70'i yalnızca US-21 ile sınırlandırdım, kök dizindeki fazla dosyayı temizledim ve US-18/US-19 kayıtlarını Tamamlandı durumuna aldım.  | Projede çalışmadım. | Yok |
 | 07.12.2026 | Eray |  |  |  |
 |  | Esat |  |  |  |
-|  | Mert |  |  |  |
+|  | Mert | Projede çalışmadım. | Kübra’nın onayladığı #73’ü develop’a birleştirdim. KKY-29 için Kübra’nın beş belge/akış kontrol sonucunu ve ürün kabulünü dosyalara aktardım. KKY-28/29’un kapanışını, ortak raporu ve takip notlarını güncelledim; açık kontrolleri ve 6 Aralık kapsam kararının eksik kaydını belirledim. | Yok. |
 |  | Kübra |  |  |  |
 |  | Kadir |  |  |  |
-|  | Enes |  |  |  |
+|  | Enes | Projede çalışmadım. | PR #63 kapsamında eksik olan US-18–US-21 tasarım dosyaları için test ve hazırlık dokümanlarına uyumlu `us-18-ceza-hesabi.md`, `us-19-tahsilat-makbuz.md`, `us-20-aylik-en-cok-okunanlar-raporu.md` ve `us-21-kitap-detayindan-guvenli-paylasim.md` içeriklerini hazırladım; US-20 ve US-21'in test/QA geçiş durumunu kontrol ettim ve rapor kayıtlarını güncelledim.  | Yok |
 | 08.12.2026 | Eray |  |  |  |
 |  | Esat |  |  |  |
 |  | Mert |  |  |  |
