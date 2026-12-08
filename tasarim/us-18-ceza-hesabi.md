@@ -43,7 +43,7 @@ Kitap iade edildiğinde ceza tutarı kesinleşir ve öğrencinin hesabında gör
 
 | Kabul kriteri veya kapsam kuralı | Tasarım kanıtı | Kontrol kaydı |
 | :--- | :--- | :--- |
-| 1. İade tarihi geçen her ödünç kaydı için gecikme günü otomatik hesaplanır | C 01 ve İşlem sırası | KS-18-01 |
-| 2. Ceza tutarı, gecikme günü ile yöneticinin belirlediği günlük ceza tutarının çarpımıdır | C 01 ve İşlem sırası | KS-18-02 |
-| 3. Kitap iade edildiğinde ceza tutarı kesinleşir ve öğrencinin hesabında görünür; iade tarihinden önce veya o gün iade edilen kitap için ceza oluşmaz | C 02, C 03 ve İşlem sırası | KS-18-03 |
-
+| 1. İade tarihi geçen her ödünç kaydı için gecikme günü otomatik hesaplanır | C 01 ve İşlem sırası | KS-18.1 |
+| 2. Ceza tutarı, gecikme günü ile yöneticinin belirlediği günlük ceza tutarının çarpımıdır | C 01 ve İşlem sırası | KS-18.2 |
+| 3. Kitap iade edildiğinde ceza tutarı kesinleşir ve öğrencinin hesabında görünür | C 03 ve İşlem sırası | KS-18.3 |
+| 4. İade tarihinden önce veya o gün iade edilen kitap için ceza oluşmaz | C 02 ve İşlem sırası | KS-18.4 |
