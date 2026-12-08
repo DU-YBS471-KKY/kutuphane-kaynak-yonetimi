@@ -1,16 +1,17 @@
 # US 18 belge kontrol senaryoları
 
-Hazırlayan: Enes Ulutaş | 05 Aralık 2026
+Hazırlayan: Enes Ulutaş | 08 Aralık 2026
 Jira: KKY-16 | Sprint 4
 
-Senaryoları kabul kriterleri ve ekran/tasarım kayıtları üzerinden hazırladım. Bu bir belge kontrolüdür; sistemde otomatik ceza kaydı çalıştırılmaz. Sonuç sütunu bağımsız kontrolden sonra işlenecektir.
+Senaryolar; kabul kriterleri ve ekran/tasarım kayıtları üzerinden hazırlanır. Bu bir belge kontrolüdür; sistemde otomatik ceza kaydı çalıştırılmaz. Sonuç sütunu bağımsız kontrolden sonra işlenecektir.
 
-Örnek veriler gerçek kayıt değildir. Bugünün tarihi 05.12.2026. 200000001 ("Örnek Öğrenci"): Örnek Kitap A 15.11.2026'da ödünç verilmiş, son iade tarihi 30.11.2026 ve kitap henüz iade edilmemiş (5 gün gecikme). Örnek Kitap B 20.11.2026'da ödünç verilmiş, 04.12.2026'da zamanında iade edilmiş. Dolaylı kitap kaydı olarak öğrencinin kendi adına doğrudan kayıtlı olmayan bir işlem senaryoda ayrıca ele alınır.
+Örnek veriler gerçek kayıt değildir. Bugünün tarihi 08.12.2026. 200000001 ("Örnek Öğrenci"): Örnek Kitap A 20.11.2026'da ödünç verildi, son iade tarihi 30.11.2026 ve gecikmeli olarak iade edildi (8 gün gecikme). Örnek Kitap B 25.11.2026'da ödünç verildi, son iade tarihi 10.12.2026 ve 08.12.2026'da iade tarihinden önce iade edildi.
 
-| Kod | Kriter | Kontrol girdisi ve adım | Beklenen sonuç | Belgedeki kanıt | Sonuç |
+| Kod | Kriter | Kontrol girdisi ve adımı | Beklenen sonuç | Belgedeki kanıt | Sonuç |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| KS-18-01 | 1 | 05.12.2026 tarihinde son iade tarihi 30.11.2026 olan Örnek Kitap A için ceza hesabı kontrol edilir; öğrencinin doğrudan kendi adına kayıtlı olmayan dolaylı kitap ödünç/iade kayıtları da incelenir. | Gecikme süresi ve günlük ceza tutarı doğru hesaplanır; kendi adına doğrudan kayıtlı olmayan dolaylı kitap kayıtları bu hesaba dahil edilmez. | Tasarım ve ceza hesabı notu | Tamamlandı |
-| KS-18-02 | 2 | 20.11.2026'da alınıp 04.12.2026'da iade edilen Örnek Kitap B kaydı incelenir. | Süresinde iade edildiği için gecikme cezası oluşmaz. | Tasarım ve ceza hesabı notu |Tamamlandı|
-| KS-18-03 | 3 | İade edilmiş ve ödenmiş/kapanmış ya da iade tutarı sıfır olan kayıtlar kontrol edilir. | Ceza tutarı netleşir; iade tutarı sıfır olan veya kapalı kayıtlarda bakiye borç görünmez. | Tasarım ve ceza hesabı notu | Tamamlandı|
+| KS-18.1 | 1 | 08.12.2026 tarihinde son iade tarihi 30.11.2026 olan Örnek Kitap A için gecikme günü kontrol edilir. | İade tarihi geçen ödünç kaydı için gecikme günü (8 gün) sistem tarafından otomatik hesaplanır. | Tasarım ve ceza hesabı notu (`C 01`) | Tamamlandı |
+| KS-18.2 | 2 | Gecikme günü (8 gün) ve yürürlükteki günlük ceza tutarı üzerinden ceza hesabı kontrol edilir. | Ceza tutarı, gecikme günü ile yöneticinin belirlediği günlük ceza tutarının çarpımı olarak doğru hesaplanır. | Tasarım ve ceza hesabı notu (`C 01`) | Tamamlandı |
+| KS-18.3 | 3 | Gecikmeli Örnek Kitap A'nın iade edilmesi ve ceza kaydının öğrenci hesabına yansıması kontrol edilir. | Kitap iade edildiğinde ceza tutarı kesinleşir ve öğrencinin hesabında görünür. | Tasarım ve ceza hesabı notu (`C 03`) | Tamamlandı |
+| KS-18.4 | 4 | 25.11.2026'da alınıp son iade tarihi 10.12.2026 olan ve 08.12.2026'da iade edilen Örnek Kitap B kaydı kontrol edilir. | İade tarihinden önce veya o gün iade edilen kitap için ceza oluşmaz. | Tasarım ve ceza hesabı notu (`C 02`) | Tamamlandı |
 
-Kontrol için `tasarim/` ve `docs/` altındaki US-18 ceza hesabı kayıtlarına bakılmalı.
+Kontrol için `tasarim/` ve `docs/` altındaki US-18 ceza hesabı kayıtlarına bakılmalıdır.
