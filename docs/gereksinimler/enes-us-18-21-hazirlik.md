@@ -1,10 +1,5 @@
 # US 18-21: İş Kuralları ve Doğrulama Mantığı
 
-- **Kapsam:** Sprint 4 | 18 SP / Planlanan 0 SP / Kalan 0 SP
-- **Öncelik Sırası:** US-18 -> US-19 -> US-20 -> US-21 (0.Aralık'ta US-18/US-19 belgeleri kapsamınca US-20 Product Backlog'a alınır)
-
----
-
 ## 1. US 18: Geciken Her Gün İçin Otomatik Ceza Hesabı - İş Kuralları
 
 - **Jira Konu:** [KKY-16](https://dagdelen41.atlassian.net/browse/KKY-16)
@@ -26,8 +21,6 @@ Kütüphane görevlisi olarak, iade tarihi geçen kitaplar için gecikme cezası
 - **US-18.3 (İade Durumu ve Ceza Kesinleşmesi):** Kitap iade edildiğinde ceza tutarı kesinleşir ve öğrencinin hesabında açık kayıt olarak işlenir.
 - **US-18.4 (Zamanında İade Kuralı):** İade tarihinden önce veya o gün iade edilen kitaplar için ceza oluşturulmaz ve sonuç "0" olarak üretilir.
 
----
-
 ## 2. US 19: Görevli Ceza Tahsilatı ve Makbuz Kaydı - İş Kuralları
 
 - **Jira Konu:** [KKY-17](https://dagdelen41.atlassian.net/browse/KKY-17)
@@ -47,8 +40,6 @@ Kütüphane görevlisi olarak, öğrencide bulunan kesinleşmiş gecikme cezalar
 - **US-19.2 (Tahsilat Durumu ve Makbuz Kayıtları):** Tahsilat onaylandığında ilgili cezanın durumu "Ödendi" olarak güncellenir; makbuz numarası, tarih, tutar ve işlemi yapan görevli bilgisi zorunlu olarak kaydedilir.
 - **US-19.3 (Yeni Ödünç Uyarısı):** Sistemde ödenmemiş gecikme cezası bulunan bir öğrenci için yeni ödünç alınmak istendiğinde görevliye uyarı mesajı gösterilir.
 
----
-
 ## 3. US 20: Admin Aylık En Çok Okunanlar Raporu - İş Kuralları
 
 - **Jira Konu:** [KKY-18](https://dagdelen41.atlassian.net/browse/KKY-18)
@@ -67,8 +58,6 @@ Sistem yöneticisi (Admin) olarak, aylık en çok ödünç alınan kitapların r
 - **US-20.1 (Ay/Yıl Filtresi ve Erişim):** Aylık en çok okunanlar raporu ekranına yalnızca "Admin" rolüne sahip kullanıcılar erişebilir; "Öğrenci" ve "Kütüphane Görevlisi" rollerinde erişim engellenir.
 - **US-20.2 (Ödünç Sayısına Göre Sıralama):** Seçilen ay ve yıla göre en çok ödünç alınan kitaplar ödünç sayısına göre azalan sırada listelenir; her satırda kitap adı, yazar ve toplam ödünç sayısı gösterilir.
 - **US-20.3 (Boş Kayıt Durumu):** Seçilen ay ve yıl aralığında herhangi bir ödünç işlemi bulunmazsa tablo yerine standart olarak "Bu ay için kayıt bulunamadı" mesajı gösterilir.
-
----
 
 ## 4. US 21: Kitap Detayından Güvenli Paylaşım - İş Kuralları
 
