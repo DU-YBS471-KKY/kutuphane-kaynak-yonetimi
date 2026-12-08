@@ -1,28 +1,23 @@
-# US 18-21: İş Kuralları ve Doğrulama Mantığı
-
-- Kapsam: Açılış 8 iş / 16 SP — Güncel 9 iş / 21 SP
-- Öncelik Sırası: US-18 -> US-19 -> US-21 -> US-20 (6 Aralık'ta US-18/19 bulguları kapanmazsa US-20 Product Backlog'a alınır)
-
-## 1. US 18: Gecikme Her Gün İçin Otomatik Ceza Hesabı - İş Kuralları
+## 1. US 18: Geciken Her Gün İçin Otomatik Ceza Hesabı - İş Kuralları
 
 - **Jira Konu:** [KKY-16](https://dagdelen41.atlassian.net/browse/KKY-16)
 - **Sorumlu:** Enes Ulutaş
 - **Story Points:** 5 | **Jira Story Points:** 5
 
 ### Kullanıcı Hikayesi
-Kütüphane görevlisi olarak, iade tarihi geçen kitaplar için gecikme cezasını otomatik hesaplamalısın ki süreç sorunsuz ve sıfır hatayla çalışabilsin.
+Kütüphane görevlisi olarak iade tarihi geçen kitaplar için gecikme cezasının otomatik hesaplanmasını istiyorum, böylece cezaları elle hesaplamak zorunda kalmayayım.
 
 ### Kabul Kriterleri
-1. İade tarihi geçen her dolaylı veya doğrudan iade edilen kitap için gecikme günü sistem tarafından otomatik hesaplanmalıdır.
-2. Ceza tutarı, gecikme günü ile yürürlükteki kuralda tanımlanan günlük ceza tutarının çarpımı olmalıdır.
-3. Gecikme günü sıfır veya iade tarihi sıfır olduğunda ceza tutarı "0" olarak sonuçlanmalıdır.
+1. İade tarihi geçen her ödünç kaydı için gecikme günü otomatik hesaplanır.
+2. Ceza tutarı, gecikme günü ile yöneticinin belirlediği günlük ceza tutarının çarpımıdır.
+3. Kitap iade edildiğinde ceza tutarı kesinleşir ve öğrencinin hesabında görünür.
+4. İade tarihinden önce veya o gün iade edilen kitap için ceza oluşmaz.
 
 ### İş Kuralları ve Doğrulama Mantığı
-- **US-18.1 (Gecikme Günü Hesabı):** İade tarihi geçmiş ancak henüz iade edilmemiş veya gecikmeli iade edilmiş kitaplar için gecikme günü sistem tarafından otomatik olarak hesaplanır.
-- **US-18.2 (Ceza Tutarı Formülü):** Toplam ceza tutarı, hesaplanan gün sayısı ile yürürlükteki kuralda tanımlanan günlük ceza tutarının çarpımıyla belirlenir.
-- **US-18.3 (Ceza Oluşmama Koşulu):** Son iade tarihinde veya son iade tarihinden önce iade edilen kitaplar için sistem tarafından ceza oluşturulmaz ve sonuç "0" olarak üretilir.
-- **US-18.4 (Hesaplama ve Gecikme Kaydı):** Kitap iade edildiğinde hesaplanan ceza tutarı kaydedilir ve öğrencinin hesabında açık kayıt olarak işlenir.
-
+- **US-18.1 (Gecikme Günü Hesabı):** İade tarihi geçen ödünç kayıtları için gecikme günü sistem tarafından otomatik hesaplanır.
+- **US-18.2 (Ceza Tutarı Hesabı):** Ceza tutarı, hesaplanan gecikme günü ile yürürlükteki kuralda tanımlanan günlük ceza tutarının çarpımıyla belirlenir.
+- **US-18.3 (İade Durumu ve Ceza Kesinleşmesi):** Kitap iade edildiğinde ceza tutarı kesinleşir ve öğrencinin hesabında görünür.
+- **US-18.4 (Zamanında İade Kuralı):** İade tarihinden önce veya o gün iade edilen kitap için ceza oluşmaz.
 ---
 
 ## 2. US 19: Görevli Ceza Tahsilatı ve Makbuz Kaydı - İş Kuralları
