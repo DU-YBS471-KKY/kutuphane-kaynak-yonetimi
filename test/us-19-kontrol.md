@@ -1,15 +1,16 @@
 # US 19 belge kontrol senaryoları
 
-Hazırlayan: Enes Ulutaş | 05 Aralık 2026
+Hazırlayan: Enes Ulutaş | 08 Aralık 2026
 Jira: KKY-17 | Sprint 4
 
-Senaryoları kabul kriterleri ve ekran/tasarım kayıtları üzerinden hazırladım. Bu bir belge kontrolüdür; gerçek tahsilat veya makbuz kaydı düşülmez. Sonuç sütunu bağımsız kontrolden sonra işlenecektir.
+Senaryolar; kabul kriterleri ve ekran/tasarım kayıtları üzerinden hazırlanır. Bu bir belge kontrolüdür; sistemde otomatik ceza tahsilatı veya makbuz kaydı çalıştırılmaz. Sonuç sütunu bağımsız kontrolden sonra işlenecektir.
 
-Örnek veriler gerçek kayıt değildir. Bugünün tarihi 05.12.2026. 200000001 ("Örnek Öğrenci"): Örnek Kitap A için açık ceza kaydı bulunuyor; görevli tahsilat işlemini tamamlayıp makbuz kaydı oluşturur. 200000002 ("Örnek Öğrenci 2"): ödenmemiş ceza kaydı dururken yeni ödünç işlemi denemesi kontrol edilir.
+Örnek veriler gerçek kayıt değildir. Bugünün tarihi 08.12.2026. 200000001 ("Örnek Öğrenci"): Örnek Kitap A için açık ceza kaydı bulunuyor; görevli tahsilatı tamamlayıp makbuz kaydı oluşturur. 200000002 ("Örnek Öğrenci 2"): Ödenmemiş ceza durumuyla yeni ödünç isteme durumu kontrol edilir.
 
-| Kod | Kriter | Kontrol girdisi ve adım | Beklenen sonuç | Belgedeki kanıt | Sonuç |
+| Kod | Kriter | Kontrol girdisi ve adımı | Beklenen sonuç | Belgedeki kanıt | Sonuç |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| KS-19-01 | 1 | Görevli, 200000001 numaralı öğrencinin açık ceza borcunu açar ve tahsilat işlemini kaydeder. | Açık ceza "Ödendi" durumuna geçer; makbuz numarası, tarih, tutar ve işlemi yapan görevli kaydı oluşur. | Tasarım ve makbuz akışı | Tamamlandı |
-| KS-19-02 | 2 | Ödenmemiş cezası bulunan 200000002 için yeni kitap ödünç verme ekranında işlem denenir. | Yeni ödünç verilmeden önce ödenmemiş ceza uyarısı görünür. | Tasarım ve ceza kuralı notu | Tamamlandı |
+| US-19.1 | 1 | 200000001 ("Örnek Öğrenci") için tahsilat ekranı açılır ve kesinleşmiş/açık ceza kayıtları kontrol edilir. | Öğrencinin bulunduğu cezalar tahsilat ekranında listelenir; tahsilat ve makbuz işlemi yalnızca US-18 (KKY-16) kapsamında kesinleşip açık görünen cezalar üzerinden yapılabilir. | Tasarım ve tahsilat akışı (`M 01`) | Tamamlandı |
+| US-19.2 | 2 | Tahsilat onaylanır ve makbuz kaydı oluşturulur. | Tahsilat tamamlandığında ilgili cezanın durumu "Ödendi" olur; makbuz numarası, tarih, tutar ve işlemi yapan görevli kaydı zorunlu olarak kaydedilir. | Tasarım ve tahsilat akışı (`M 02`) | Tamamlandı |
+| US-19.3 | 3 | Ödenmemiş cezası bulunan 200000002 ("Örnek Öğrenci 2") için yeni ödünç verilmek istendiğinde sistem davranışı kontrol edilir. | Sistemde ödenmemiş gecikme cezası bulunan öğrenci için yeni ödünç verilmek istendiğinde görevliye uyarı mesajı gösterilir. | Tasarım ve ceza kuralı notu (`M 03`) | Tamamlandı |
 
-Kontrol için `tasarim/` altındaki US-19 ceza tahsilatı ve makbuz ekranı kayıtlarına bakılmalı.
+Kontrol için `tasarim/` altındaki US-19 ceza tahsilatı ve makbuz akışı kayıtlarına bakılmalıdır.
