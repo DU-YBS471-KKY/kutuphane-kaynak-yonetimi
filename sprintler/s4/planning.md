@@ -65,7 +65,7 @@ Yukarıdaki tablo 29 Kasım ara kaydıdır. 5 Aralık kontrolünde kapsam 9 iş 
 | Kübra | 8 saat | Teyit ettim (27 Kasım). |
 | Eray | 6 saat | Teyit ettim (29 Kasım). |
 | Esat |  | Üye teyidi bekleniyor |
-| Kadir |  | Üye teyidi bekleniyor |
+| Kadir | 6 saat | 8 Aralık'ta teyit ettim. KKY-28 ve inceleme işleri dahil. |
 | Enes | 12 saat | Teyit ettim (28 Kasım). |
 
 Öncelik: KKY-29 → 23 → 24 → 16 → 27/28 → 17 → 26; US-20 en düşük öncelikte ve Enes’te; sorumluluk ve PO kapsam teyidi tamam. 6 Aralık kararı aşağıda kayıtlı. Planlama için kendi kalan iş yükümü 6 saat, bunun içinde KKY-29 bulgu düzeltmesi/yeniden kontrolünü 1 saat olarak tahmin ettim; bunlar gerçekleşen çalışma süresi değildir. Enes 28 Kasım’da 12 saat bildirdi. Kübra 8 saat teyidi girdi; aynı satırın 11 Aralık planını kapsayıp kapsamadığı netleştirilecek. Eray 29 Kasım’da 6 saatini teyit etti; Esat ve Kadir güncel kapasite ve bug eforlarını yazacak.
