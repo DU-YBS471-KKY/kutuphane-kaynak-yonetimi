@@ -1,4 +1,4 @@
-Mert Seçkin — 8 Aralık 2026. Sprint 4 ara kaydı; sprint kapanışı henüz yapılmadı.
+Mert Seçkin — 9 Aralık 2026. Sprint 4 ara kaydı; sprint kapanışı henüz yapılmadı.
 
 # 2 DAILY STANDUP KAYDI
 
@@ -42,43 +42,43 @@ Daily 27 Kasım–11 Aralık aralığında yazılı tutulur. Herkes kendi çalı
 |  | Kübra |  | PR #61, #65 ve #66'yı onayladım; #70'e düzeltme yorumu yazdım. #63'ün kapsamını kontrol edip bulgularımı yazdım. Enes'in 15 SP yükü ve 9 işlik kapsam için PO değerlendirmemi PR #71'de ve bu raporda kaydettim. US-16/17'nin pano durumunu güncelledim. | Yok. |
 |  | Kadir |  |  |  |
 |  | Enes | US-19 tahsilat/uyarı akışını, US-20 rapor revizyonunu, PR #63'teki US-21 Epic ve senaryo/iş kuralları hizalamasını sürdürdüm; Jira'da ilgili kartı Devam Ediyor durumuna aldım. | PR #68, #69 ve #70'teki US-18/19/20 kopya ve dosya tutarsızlıklarını eşitledim; enas-us-18-21-hazirlik.md ve us-18-21-ekran-ve-senaryolar.md dosyalarındaki senaryo ve başlık düzeltmelerini tamamlayıp Jira'da KKY-26 kartını Devam Ediyor'a aldım. | Yok |
-| 02.12.2026 | Eray |  |  |  |
+| 02.12.2026 | Eray | Enes'in güncellediği PR #69 (US-20 aylık rapor) taslağını kabul kriterleri ve senaryo tutarlılığı açısından GitHub'da inceledim. | Projede çalışmadım | Yok. |
 |  | Esat |  |  |  |
 |  | Mert |  | Projede çalışmadım. | Yok. |
 |  | Kübra |  |  |  |
 |  | Kadir |  |  |  |
 |  | Enes |  | Projede çalışmadım. | Yok |
-| 03.12.2026 | Eray |  |  |  |
+| 03.12.2026 | Eray | Projede çalışmadım. | Projede çalışmadım. | Yok. |
 |  | Esat |  |  |  |
 |  | Mert |  | Jira, Trello, PR’lar ve ortak raporu kontrol ettim. Onayların güncel durumunu ve dal sayısını karşılaştırdım; hocanın az sayıda, işe göre adlandırılmış dal beklentisine göre bekleyen işleri belirledim. | Yok. |
 |  | Kübra |  |  |  |
 |  | Kadir |  |  |  |
 |  | Enes | Projede çalışmadım. | Projede çalışmadım. | Yok |
-| 04.12.2026 | Eray |  |  |  |
+| 04.12.2026 | Eray | Projede çalışmadım. | Projede çalışmadım. | Yok. |
 |  | Esat |  |  |  |
 |  | Mert |  | Projede çalışmadım. | Yok. |
 |  | Kübra |  |  |  |
 |  | Kadir |  |  |  |
 |  | Enes | Projede çalışmadım. | PR #63 (enes-us-18-21-hazirlik.md) ve PR #70 kapsamındaki US-18–US-21 gereksinim, iş kuralı, ekran akışı ve kontrol senaryoları ile PO/SM inceleme notlarını inceledim; öncelik sırasına (US-18 -> US-19 -> US-21 -> US-20) göre düzeltme planını netleştirdim. | Yok |
-| 05.12.2026 | Eray |  |  |  |
+| 05.12.2026 | Eray | Projede çalışmadım. | Jirada zaman çizelgesinde tarih güncellemeleri yaptım. | Yok. |
 |  | Esat |  |  |  |
 |  | Mert |  | #71 PO kaydını ve KKY-28’in dört senaryosunu bağımsız inceledim, açık bulgu görmedim ve onayladım. #61/#62/#64/#65/#66/#71/#72’yi develop’a birleştirdim; günlük, ortak rapor ve takip kayıtlarını güncelledim. | Yok. |
 |  | Kübra |  | KKY-29'un beş senaryosunu bağımsız kontrol ettim; hepsi uyumlu. KKY-28 ve KKY-29'un ürün kabulünü Jira'ya yazdım. US-16/17 için senaryo sonuçları girilmediğinden kabulü bekletip Kadir'den sonuç istedim. PR #73'ü inceleyip onayladım. | Yok. |
 |  | Kadir |  |  |  |
 |  | Enes | PR #63 ve PR #70 kapsamındaki gereksinim, ekran/akış ve kontrol senaryosu inceleme notlarını değerlendirip düzenleme planını netleştirdim. | docs/gereksinimler/enes-us-18-21-hazirlik.md dosyasında Jira bağlantılarını dagdelen41 olarak güncelledim, açılış (8 iş / 16 SP) ve güncel (9 iş / 21 SP) kapsam ile öncelik sırasını (US-18 -> US-19 -> US-21 -> US-20) ekledim, US-18 ve US-21 kriter ifadelerini netleştirdim; kök dizindeki fazla dosyayı temizleyip test/ altındaki us-18-kontrol.md .. us-21-kontrol.md dosyalarını güncelledim ve PR #70'i yalnızca US-21 ile sınırlandırdım. (Not: Bu tarihte US-18 ve US-19 kartlarını ekip onayı olmadan sehven "Tamamlandı" olarak işlemiştim; 08.12.2026 tarihinde bu hata düzeltilerek tüm ortamlarda "Devam Ediyor" durumuna geri çekilmiştir.) | Yok |
-| 06.12.2026 | Eray |  |  |  |
+| 06.12.2026 | Eray | Jirada zaman çizelgesinde tarih güncellemeleri yaptım. | Projede çalışmadım. | Yok. |
 |  | Esat |  |  |  |
 |  | Mert |  | Projede çalışmadım. | Yok. |
 |  | Kübra |  |  |  |
 |  | Kadir |  |  |  |
 |  | Enes | docs/gereksinimler/enes-us-18-21-hazirlik.md ve test/us-18-kontrol.md .. us-21-kontrol.md dosyalarını güncelledim, PR #70'i yalnızca US-21 ile sınırlandırdım ve kök dizindeki fazla dosyayı temizledim. ("Tamamlandı" işaretlenen US-18/US-19 kayıtları 08.12.2026 itibarıyla "Devam Ediyor" olarak düzeltilmiştir.) | Projede çalışmadım. | Yok |
-| 07.12.2026 | Eray |  |  |  |
+| 07.12.2026 | Eray | Projede çalışmadım. | Projede çalışmadım. | Yok. |
 |  | Esat |  |  |  |
 |  | Mert | Projede çalışmadım. | Kübra’nın onayladığı #73’ü develop’a birleştirdim. KKY-29 için Kübra’nın beş belge/akış kontrol sonucunu ve ürün kabulünü dosyalara aktardım. KKY-28/29’un kapanışını, ortak raporu ve takip notlarını güncelledim; açık kontrolleri ve 6 Aralık kapsam kararının eksik kaydını belirledim. | Yok. |
 |  | Kübra |  |  |  |
 |  | Kadir |  |  |  |
 |  | Enes | Projede çalışmadım. | PR #63 kapsamında eksik olan US-18–US-21 tasarım dosyaları için test ve hazırlık dokümanlarına uyumlu us-18-ceza-hesabi.md, us-19-tahsilat-makbuz.md, us-20-aylik-en-cok-okunanlar-raporu.md ve us-21-kitap-detayindan-guvenli-paylasim.md içeriklerini hazırladım; US-20 ve US-21'in test/QA geçiş durumunu kontrol ettim ve rapor kayıtlarını güncelledim. | Yok |
-| 08.12.2026 | Eray |  |  |  |
+| 08.12.2026 | Eray | Projede çalışmadım. | Projede çalışmadım. | Yok. |
 |  | Esat |  |  |  |
 |  | Mert | Onaylı #73’ü birleştirdim; KKY-29’un Kübra’ya ait kontrol sonuçlarını dosyalara aktardım. KKY-28/29’u kapattım, rapor ve takip kayıtlarını güncelledim. | Onaylı #74 ve #75’i develop’a birleştirdim. Kadir’in 12 senaryo sonucu ve Kübra’nın PO kabulüne göre US-16/17’yi Jira/Trello’da Done yaptım. US-20’yi PO kararıyla Product Backlog’a aldım; sprint kapsamını 8 iş / 16 SP olarak eşitledim. Ortak rapor, görev/bekleme tablosu, Review ve risk takibini güncelledim. | Yok. |
 |  | Kübra |  | Kadir'in US-16/17 kontrolünü (12/12 uyumlu, PR #75) ve Mert'in PR #74'ünü inceleyip onayladım; KKY-23/24'ün ürün kabulünü Jira'ya yazdım. 6 Aralık ara değerlendirmesini kaydettim: US-18/19 bulguları açık olduğu için US-20 Product Backlog'a alındı. #63 ve #70'i yeniden inceledim; kalan bulguları ve dal sayısını azaltmak için US-18–21'i #63'te birleştirme önerimi yazdım. | Yok. |
@@ -86,7 +86,7 @@ Daily 27 Kasım–11 Aralık aralığında yazılı tutulur. Herkes kendi çalı
 |  | Enes | PR #63 kapsamında eksik olan US-18–US-21 tasarım dosyalarını hazırladım, US-20 ve US-21'in test geçiş durumunu kontrol ettim ve rapor kayıtlarını güncelledim. | Önceki günlük ve pano kayıtlarında bağımsız kontrol ve PO onayı tamamlanmadan hatalı olarak "Tamamlandı" işaretlediğim US-18 (KKY-16) ve US-19 (KKY-17) maddelerini geri alarak Trello ve Jira'da "Devam Ediyor" durumuna çektim. PR #63, #68 ve #70 içindeki kontrol dosyalarında sonuç sütunlarını "Devam Ediyor" olarak güncelledim. | Yok |
 | 09.12.2026 | Eray |  |  |  |
 |  | Esat |  |  |  |
-|  | Mert |  |  |  |
+|  | Mert | Onaylı #74/#75’i birleştirdim. US-16/17’yi kontrol ve PO kabulüne göre kapattım; US-20’yi Product Backlog’a aldım. Ortak raporu, Daily ve risk takibini güncelledim, #76’yı incelemeye sundum. | Jira, Trello, Slack ve açık PR’ları kontrol ettim; yeni onay veya dosya değişikliği yok. Kapsam 8 iş / 16 SP, durum 4 Done, 3 In Progress, 1 To Do. #76 Kübra’nın incelemesinde. Yönergeye göre kapanış kanıtlarının alınacağı ekranları ve sırasını hazırladım; sprint bitmeden nihai sonuç kaydetmedim. | Yok. |
 |  | Kübra |  |  |  |
 |  | Kadir |  |  |  |
 |  | Enes |  |  |  |

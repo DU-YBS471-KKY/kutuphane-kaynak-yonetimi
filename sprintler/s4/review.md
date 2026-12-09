@@ -1,4 +1,4 @@
-Mert Seçkin — 8 Aralık 2026. Sprint 4 ara kaydı; sprint kapanışı henüz yapılmadı.
+Mert Seçkin — 9 Aralık 2026. Sprint 4 ara kaydı; sprint kapanışı henüz yapılmadı.
 
 # 3 SPRINT REVIEW RAPORU
 
@@ -33,7 +33,7 @@ Mert Seçkin — 8 Aralık 2026. Sprint 4 ara kaydı; sprint kapanışı henüz 
 
 ## 3.3 Kapanış ekleri
 
-Gerçek kapanıştan sonra Sprint Report ve Burndown görüntüleri eklenecek. Contributors görünümünde dal, tarih aralığı ve çekim tarihi yazılacak. Velocity ve Cumulative Flow kanıtlarını final raporu için ayrıca takip edeceğim. 5 Aralık takip notum: Kadir’in 42 birleşmiş dalı temizlemesinden sonra onaylı yedi PR’ı birleştirdim; kaynak dalları otomatik silindi. Kontrolde 7 dal kaldı (main, develop, üç açık PR dalı ve sahiplerine sorulacak iki eski dal). Güncel rapor değişiklikleri tek docs/sprint-4-rapor dalında incelenecek; günlük başına yeni dal açılmayacak. 8 Aralık’ta #74/#75 onaylarıyla birleşti ve kaynak dalları otomatik silindi. Enes eski patch-1 dalını, PDF zaten develop’da olduğu için sildi; Eray kendi eski dalının korunmasını istedi. Güncel rapor yine tek docs/sprint-4-rapor dalında incelenecek. Sprint tamamlandığında develop → main aktarımı ve sürüm etiketi Kadir’le kontrol edilerek hazırlanacak.
+9 Aralık’ta yönergenin 2. sayfasına göre Board, iş akışı, Sprint Report, Velocity ve Cumulative Flow için kanıt planımı hazırladım. Burndown sprint takibidir; Contributors ekip ekidir. Ekranlar, filtreler ve çekim sırası kanit-takip.md’dedir. Nihai görüntüler gerçek kapanışta alınacak. #76 incelemede; develop → main aktarımı ve sürüm etiketi kapanışta Kadir’le hazırlanacak.
 
 # 4 SPRINT RETROSPEKTİF
 

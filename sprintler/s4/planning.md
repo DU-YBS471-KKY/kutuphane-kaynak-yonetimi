@@ -1,4 +1,4 @@
-Mert Seçkin — 8 Aralık 2026. Sprint 4 ara kaydı; sprint kapanışı henüz yapılmadı.
+Mert Seçkin — 9 Aralık 2026. Sprint 4 ara kaydı; sprint kapanışı henüz yapılmadı.
 
 # 1 SPRINT PLANNING NOTU
 
@@ -34,7 +34,7 @@ Eray’ın Sprint 3 sırasında verdiği ürün kararları ve Esat’ın gerçek
 
 | Kişi | Şimdi yapacağı | Neyi veya kimi bekliyor |
 | --- | --- | --- |
-| Mert | 8 Aralık’ta onaylı #74/#75’i develop’a birleştirdim. Kadir’in 12 senaryo gözlemi ve Kübra’nın PO kabulüne göre US-16/17’yi Jira/Trello’da Done yaptım. US-20’yi PO kararına göre sprintten çıkardım. Ortak rapor, Daily ve pano kayıtlarını güncelledim. | KKY-28/29 ve US-16/17 için inceleme/kabul beklemiyorum. Güncel rapor değişiklikleri bağımsız incelemeye sunulacak. Enes’in düzeltmeleri, Esat’ın kontrolleri ve Kübra’nın kabulleri ekip kapanışı için izleniyor; diğer takip işlerimi durdurmuyor. |
+| Mert | 9 Aralık’ta Jira, Trello, Slack ve açık PR’ları kontrol ettim; yeni onay veya dosya değişikliği yok. Bugünkü Daily kaydımı ve kapanış kanıtlarının alınma sırasını hazırladım. #74/#75 birleşmiş, US-16/17 kapanmış ve US-20 Product Backlog’dadır. | #76 için Kübra’nın incelemesini bekliyorum; onay gelince birleştireceğim. Bu inceleme diğer hazırlıklarımı durdurmuyor. Sprint kapanışında Enes’in düzeltmeleri, bağımsız kontroller ve PO kabulleri izleniyor. |
 | Kübra | #74/#75’i onayladı; US-16/17’nin ürün kabulünü ve US-20’nin Product Backlog’a alınması kararını 8 Aralık’ta Jira’ya kaydetti. Enes’in son dosyalarını inceler; US-21’i bağımsız kontrol eder ve uygun işlerin ürün kabulünü kaydeder. | Enes’in kalan düzeltmelerini; US-18/19 için Esat’ın bağımsız kontrolünü bekliyor. US-16/17 için Kadir’den yanıt beklemiyor. |
 | Eray | #62 ve #69 incelemeleri tamam. 6 saat kapasitesini 29 Kasım’da teyit etti. Esat’la S1/S2 teslim ve erişim bilgisini netleştirir. 7 Aralık’ta korunmasını istediği eski patch-1 dalını Kadir’le değerlendirir. | US-20 için devir yanıtı beklenmiyor; sorumlu Enes. Eski dal için Kadir’le, teslim bilgisi için Esat’la eşleştirme yapılacak. |
 | Esat | KKY-27 için fix/kky-27-baslik-arama dalında çözüm eki ve altı senaryo hazırladı; PR açıp bağımsız incelemeye sunar, Jira’daki To Do durumunu gerçek çalışmasıyla eşitler. US-18/19 ve #63’ü bağımsız kontrol eder; kapasitesini ve günlüğünü yazar. | KKY-27 hazırlığı için bekleyen kişi yok. #63’ün nihai kontrolü Enes’in düzeltmesinden sonra yapılır. |
