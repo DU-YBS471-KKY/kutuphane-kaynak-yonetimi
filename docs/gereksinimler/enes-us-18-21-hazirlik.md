@@ -1,6 +1,6 @@
 ## 1. US-18: Gecikmeli Her Gün İçin Otomatik Ceza Hesabı - İş Kuralları
 
-* **Jira Konu:** [KKY-16](https://duybs471.atlassian.net/browse/KKY-16)
+* **Jira Konu:** [KKY-16](https://dagdelen41.atlassian.net/browse/KKY-16)
 * **Öncelik:** Orta
 * **Story Puanı:** 5 | **Jira Story Puanı:** 5
 
@@ -21,7 +21,7 @@ Kütüphane görevlisi olarak, iade tarihi geçen kitaplar için gecikme sonucun
 
 ## 2. US-19: Görevli Ceza Tahsilatı ve Makbuz Kaydı - İş Kuralları
 
-* **Jira Konu:** [KKY-17](https://duybs471.atlassian.net/browse/KKY-17)
+* **Jira Konu:** [KKY-17](https://dagdelen41.atlassian.net/browse/KKY-16)
 * **Öncelik:** Orta
 * **Story Puanı:** 3 | **Jira Story Puanı:** 3
 
@@ -40,7 +40,7 @@ Kütüphane görevlisi olarak, öğrencide bulunan borçları/gecikme cezaların
 
 ## 3. US-20: Admin Aylık En Çok Okunanlar Raporu - İş Kuralları
 
-* **Jira Konu:** [KKY-18](https://duybs471.atlassian.net/browse/KKY-18)
+* **Jira Konu:** [KKY-18](https://dagdelen41.atlassian.net/browse/KKY-16)
 * **Öncelik:** Düşük
 * **Story Puanı:** 5 | **Jira Story Puanı:** 5
 
@@ -59,7 +59,7 @@ Sistem yöneticisi (Admin) olarak, aylık en çok ödünç alınan kitapların r
 
 ## 4. US-21: Kitap Detayından Güvenli Paylaşım - İş Kuralları
 
-* **Jira Konu:** [KKY-26](https://duybs471.atlassian.net/browse/KKY-26)
+* **Jira Konu:** [KKY-26](https://dagdelen41.atlassian.net/browse/KKY-26)
 * **Öncelik:** Düşük
 * **Story Puanı:** 2 | **Jira Story Puanı:** 2
 
