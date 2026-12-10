@@ -109,3 +109,25 @@ Eray 21 Kasım'da PR #40 ve PR #44'te şu kararı verdi. Önceki sürümde açı
 Bu kararları yukarıdaki ekranlara ve senaryolara işledim. Örnek öğrenci 2000000001'in aktif ödünç sayısı Kübra'nın US-15 L01 örneğiyle aynı olacak şekilde 1'den başlar.
 
 [Kontrol senaryoları](../test/us-11-kontrol.md) · [Gereksinimler](../docs/gereksinimler/kadir-us-11-13-hazirlik.md)
+
+## KKY 28 üç kitap sınırının ödünç anında kontrolü
+
+Abdülkadir Güneş — 3 Aralık 2026, Sprint 4
+
+Ders senaryosundaki hatada üç aktif ödüncü olan öğrenciye müsait "Sefiller" kitabı ödünç verilebiliyor ve aktif ödünç 4 / 3 görünüyor. Bu taslakta üç kitap sınırı yalnızca öğrenci kartı okutulduğunda kontrol ediliyordu. Kart okutulduktan sonra aynı öğrenciye başka bir masada kayıt açılırsa ekrandaki sayı eski kalır ve "Odunc ver" sınırı aşan kaydı oluşturabilir. Çalışan uygulama bulunmadığı için hatanın teknik kök nedeni doğrulanmadı.
+
+Düzeltme olarak sınır iki noktada kontrol edilir.
+
+- Öğrenci kartı okutulunca. Aktif ödünç 3 ise O02 uyarısı çıkar ve kopya barkodu alanı açılmaz. Bu kural değişmedi.
+- "Odunc ver" seçilince, kayıt oluşmadan hemen önce. Öğrencinin güncel aktif ödünç sayısı yeniden okunur. Sayı 3 ise "Öğrenci aynı anda en fazla 3 kitap alabilir." uyarısı çıkar. Kayıt oluşmaz, kopyanın durumu ve müsait kopya sayısı değişmez. Ekrandaki aktif ödünç bilgisi 3 / 3 olarak yenilenir.
+
+Böylece aktif ödünç sayısı 3'ü geçmez. Bu, Eray'ın 19 Kasım kararındaki "sınır doluysa yeni ödünç kaydı oluşmaz" kuralının ödünç anına da uygulanmasıdır. Yeni bir kural eklenmedi.
+
+```text
+  -> Odunc ver secildi
+  -> Ogrencinin guncel aktif odunc sayisi yeniden okunur
+     3 ise: O02 uyarisi, kayit yok, ekranda 3 / 3
+     3'ten azsa: kayit olusur (O03)
+```
+
+Kontrol kaydı: [KKY-28 üç kitap sınırı senaryoları](../test/kky-28-uc-kitap-siniri-kontrol.md). Bu bölüm ders kapsamındaki belge ve akış düzeltmesidir. Bağımsız kontrol bekleniyor.

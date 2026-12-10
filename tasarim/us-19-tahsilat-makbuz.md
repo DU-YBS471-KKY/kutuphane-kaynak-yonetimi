@@ -1,5 +1,6 @@
 # US 19 ceza tahsilatı ve makbuz kaydı ekranı ve işlem akışı
 
+
 * **Sorumlu:** Enes Ulutaş | **Tarih:** 28 Kasım 2026 | **Güncelleme:** 09 Aralık 2026
 * **Jira:** KKY-17 | **Sprint 4** | **3 SP**
 * **Durum:** Devam Ediyor (Belge kontrolü ve inceleme için hazırlandı)
@@ -47,3 +48,5 @@ Tahsilat / ödünç ekranı açıldığında -> Öğrencide US-18 kapsamında ke
 | 1. Öğrencide bulunduğu cezalar tahsilat ekranında listelenebilmelidir | M 01 ve İşlem sırası | US-19.1 |
 | 2. Tahsilat tamamlandığında ceza durumu "Ödendi" olur ve makbuz numarası, tarih, tutar ve işlemi yapan görevli kaydedilebilmelidir | M 02 ve İşlem sırası | US-19.2 |
 | 3. Ödenmemiş cezası olan öğrencide yeni ödünç verilmek istendiğinde sistem uyarı göstermelidir | M 03 ve İşlem sırası | US-19.3 |
+
+
