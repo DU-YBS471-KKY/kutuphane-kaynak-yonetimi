@@ -21,7 +21,7 @@ Kütüphane görevlisi olarak, iade tarihi geçen kitaplar için gecikme sonucun
 
 ## 2. US-19: Görevli Ceza Tahsilatı ve Makbuz Kaydı - İş Kuralları
 
-* **Jira Konu:** [KKY-17](https://dagdelen41.atlassian.net/browse/KKY-16)
+* **Jira Konu:** [KKY-17](https://dagdelen41.atlassian.net/browse/KKY-17)
 * **Öncelik:** Orta
 * **Story Puanı:** 3 | **Jira Story Puanı:** 3
 
@@ -40,7 +40,7 @@ Kütüphane görevlisi olarak, öğrencide bulunan borçları/gecikme cezaların
 
 ## 3. US-20: Admin Aylık En Çok Okunanlar Raporu - İş Kuralları
 
-* **Jira Konu:** [KKY-18](https://dagdelen41.atlassian.net/browse/KKY-16)
+* **Jira Konu:** [KKY-18](https://dagdelen41.atlassian.net/browse/KKY-18)
 * **Öncelik:** Düşük
 * **Story Puanı:** 5 | **Jira Story Puanı:** 5
 
