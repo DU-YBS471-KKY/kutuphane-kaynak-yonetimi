@@ -50,5 +50,5 @@ Kitap iade edildiğinde ceza tutarı kesinleşir ve öğrencinin hesabında gör
 | :--- | :--- | :--- |
 | 1. İade tarihi geçen her ödünç kaydı için gecikme günü otomatik hesaplanır. | C 01 ve İşlem sırası | US-18.1 |
 | 2. Ceza tutarı, gecikme günü ile yöneticinin belirlediği günlük ceza tutarının çarpımıdır. | C 01 ve İşlem sırası | US-18.2 |
-| 3. Kitap iade edildiğinde ceza tutarı kesinleşir ve öğrencinin hesabında görünür. | C 03 ve İşlem sırası | US-18.3 |
+| 3. Kitap iade edildiğinde ceza tutarı kesinleşir ve öğrencinin hesabında görünür. | C 04 ve İşlem sırası | US-18.3 |
 | 4. İade tarihinden önce veya o gün iade edilen kitap için ceza oluşmaz ve sonuç `"0"` olarak üretilir. | C 02 ve İşlem sırası | US-18.4 |
