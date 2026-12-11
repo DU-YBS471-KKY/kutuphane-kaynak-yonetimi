@@ -1,4 +1,4 @@
-Mert Seçkin — 11 Aralık 2026. Sprint 4 ara kaydı; ürün işleri tamamlandı, gerçek sprint kapanışı henüz yapılmadı.
+Mert Seçkin — Sprint 4 kapanış kaydım. Sprinti 11 Aralık 2026 23.51’de kapattım; planlanan bitiş 23.55’ti. Sonuç: 8 tamamlanan iş, 16 SP, 0 tamamlanmamış iş.
 
 # 7 TAKIM VE KRİZ YÖNETİMİ — KRİZ SİMÜLASYONU #2
 

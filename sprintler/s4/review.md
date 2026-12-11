@@ -1,4 +1,4 @@
-Mert Seçkin — 11 Aralık 2026. Sprint 4 ara kaydı; ürün işleri tamamlandı, gerçek sprint kapanışı henüz yapılmadı.
+Mert Seçkin — Sprint 4 kapanış kaydım. Sprinti 11 Aralık 2026 23.51’de kapattım; planlanan bitiş 23.55’ti. Sonuç: 8 tamamlanan iş, 16 SP, 0 tamamlanmamış iş.
 
 # 3 SPRINT REVIEW RAPORU
 
@@ -10,7 +10,7 @@ Mert Seçkin — 11 Aralık 2026. Sprint 4 ara kaydı; ürün işleri tamamland�
 
 ## 3.1 Hedef değerlendirmesi
 
-11 Aralık ara kontrolüm: Sprint aktif; planlanan bitiş bugün 23.55. Jira’da kapsam 8 iş / 16 SP ve durum 8 Done. US-18/19 için Esat’ın 7/7; US-21 ve KKY-27 için Kübra’nın 9/9 belge/akış kontrolü ve dört işin PO kabulü tamam. #63 ve #77’yi develop’a birleştirip panoları eşitledim. US-20 Product Backlog’da korunuyor. Nihai kapanış henüz yapılmadı; rapor arşivi, retro eylemi ve gerçek kapanış kanıtları tamamlanacak. #78 sürüm PR’ı taslak kalır.
+Sprint 4’ü 11 Aralık 2026 23.51’de kapattım; Jira Sprint Report kaydında kapatan kişi Mert Seçkin olarak görünüyor. Planlanan bitiş 23.55 korunur. Sonuç: 8 tamamlanan iş, 16 SP ve 0 tamamlanmamış iş. US-20 kapsamdan çıkarılmış iş olarak ayrı görünür, Product Backlog’da korunur. Esat’ın 7/7 ve Kübra’nın 9/9 belge/akış kontrolü, PO kabulleri ve #63/#77 birleşmeleri tamam. Altı üyenin retro görüşü ve ortak eylem derlemesi raporda. Kapanış ekranlarını ve son arşivi bu gerçek sonuçla eşitliyorum; #78 sürüm aktarımını Kadir takip eder.
 
 | İş | Çıktı ve PR | Bağımsız kontrol | PO kabulü | Son durum |
 | --- | --- | --- | --- | --- |
@@ -33,7 +33,7 @@ Mert Seçkin — 11 Aralık 2026. Sprint 4 ara kaydı; ürün işleri tamamland�
 
 ## 3.3 Kapanış ekleri
 
-11 Aralık: Ürün işleri tamam. Kapanış sonrası grafik ve ekranlar kanit-takip.md’ye göre eklenecek. Güncel rapor #76’da; #78 sürüm aktarımı ve etiketi Kadir’le kapanış sonrasında hazırlanacak.
+Sprinti 11 Aralık 23.51’de kapattım: 8 iş tamam, 16 SP; kalan iş yok. Kapanış öncesi pano ile kapanış sonrası Sprint Report, Burndown, Velocity ve dönem CFD kanıtlarını arşive ekliyorum. Son rapor #76, sürüm aktarımı #78 üzerinden izlenir.
 
 # 4 SPRINT RETROSPEKTİF
 
@@ -43,7 +43,7 @@ Mert Seçkin — 11 Aralık 2026. Sprint 4 ara kaydı; ürün işleri tamamland�
 | SM | Mert Seçkin |
 | Hazırlayan / takip | Enes ve Kübra; ekip görüşleri |
 
-Sprint sonunda herkes kendi görüşünü verir. Ortak raporda Kadir, Mert, Eray, Kübra ve Esat’ın görüşleri mevcut. Enes’in görüşü ile ortak eylemin sorumlu, takvim ve başarı ölçütü eksik; ekip teyidiyle tamamlanacak. Kendi önerilerimi ortak karar gibi yazmadım.
+Altı üyenin retro görüşü raporda mevcut. Kübra, Enes’in önerisiyle ortak eylem satırını derleyip sorumlu, takvim ve başarı ölçütünü doldurdu. 11 Aralık 23.28’de Slack’te ekipten son görüşleri istedi; derleme tamam, tüm üyelerin ayrı ayrı teyidi henüz kayıtlı değil.
 
 ## 4.1 Devam edilecekler
 
@@ -54,6 +54,7 @@ Sprint sonunda herkes kendi görüşünü verir. Ortak raporda Kadir, Mert, Eray
 | PO ve SM rol devrinin sorunsuz işlemesi, geçmiş ürün kararlarının (US-21 sınırlı paylaşım gibi) korunması ve Kübra'nın 6 Aralık ara değerlendirmesinde iş yükü riskini (R09) görüp US-20'yi Product Backlog'a alması gerçekçi bir kapsam yönetimiydi; bu sayede kalan işlerin kalitesi korundu. | Eray |
 | İnceleme bulgularının PR yorumunda madde madde yazılıp aynı PR'da düzeltilmesi sürsün. #63'te Jira anahtarı, puan ve sürüm farkları bu yolla kapandı. | Kübra |
 | Hata ve hikâye çıktılarında (KKY-27, US-18, US-19) tasarım kuralları ile kontrol senaryolarının bağımsız kontrol ve PO kabulünden geçtikten sonra kapatılması düzeni korunsun. | Esat |
+| Tasarım, gereksinim ve test dosyalarının madde numaraları ve Jira kabul kriterleriyle birebir eşleştirilerek bağımsız kontrole sunulması. | Enes |
 
 ## 4.2 İyileştirilecekler
 
@@ -64,6 +65,7 @@ Sprint sonunda herkes kendi görüşünü verir. Ortak raporda Kadir, Mert, Eray
 | 2–4 Aralık ve 6–11 Aralık arasında projeye vakit ayıramadım; bu yüzden eski patch-1 dalının değerlendirilmesi ve S1/S2 teslim erişim teyidi (R08) gibi açık takip maddeleri son güne sarktı. Ayrıca sprint içinde aynı işlerin farklı PR'larda (#63, #68, #70) birden fazla sürümle dağılması ek kontrol yükü çıkardı. | Eray |
 | 28–30 Kasım, 2–4, 6–7 ve 9–10 Aralık'ta projede çalışmadım. Ürün kabulleri birkaç güne yığıldı; US-21 ve KKY-27 kontrolü son güne kaldı. İnceleme ve kabul isteklerini en geç ertesi gün yanıtlayacağım. | Kübra |
 | PR'lardaki biçim ve bağlantı kontrolleri (kapanmayan kod blokları, Jira linkleri, merge çakışmaları) incelemeye açılmadan önce Preview sekmesinden kontrol edilmeli; böylece son gün ek düzeltme turu azalır. | Esat |
+| Aynı hikâyeye ait değişikliklerin birden fazla PR/dal yerine tek bir güncel PR üzerinde toplanması ve bağımsız kontrol/PO onayı tamamlanmadan pano durumlarının "Tamamlandı" olarak işaretlenmemesi. | Enes |
 
 ## 4.3 Denenecekler
 
@@ -74,10 +76,11 @@ Sprint sonunda herkes kendi görüşünü verir. Ortak raporda Kadir, Mert, Eray
 | Her iş için en baştan tek güncel PR üzerinden ilerleyip eski/artık dalları (ör. patch-1) birleşme sonrası hemen temizleyelim; ayrıca Mert'in önerdiği kapanış öncesi tek ekranlık yazılı kontrol listesini ve R08 gibi teslim/erişim teyitlerini standart kapanış adımına ekleyelim. | Eray |
 | Kapsam riskini tarihli bir ara kontrolle yönetelim: Planning'de "şu tarihte şu koşul sağlanmazsa en düşük öncelikli iş Product Backlog'a döner" kuralı yazılsın. US-20 kararı bu sayede tartışmasız verildi. | Kübra |
 | Bağımsız kontrol yapan üye, gözlemlerini PR/Jira yorumuyla aynı anda ilgili test dosyasının Sonuç sütununa da işlesin; kapanışta ayrıca aktarım beklenmesin. | Esat |
+| PR açmadan önce kontrol listesi (çakışma, Jira linkleri ve bölüm referansları) ile ön kontrol yapılarak inceleme turlarının kısaltılması. | Enes |
 
 | Eylem | Sorumlu | Takvim | Kontrol ve başarı ölçütü |
 | --- | --- | --- | --- |
-|  |  |  |  |
+| Kapanış kontrol listesi: Her iş tek dal ve tek güncel PR'dan ilerler. Her iş için PR, bağımsız kontrol sonucu (test dosyasının Sonuç sütununda), PO kabulü ve pano durumu tek tabloda aynı satırda izlenir. Birleşen dal hemen silinir; kapsam riski için Planning'de tarihli ara kontrol yazılır. Bağımsız kontrol ve PO onayı alınmadan kart Done yapılmaz. (4.3'teki önerilerle Enes'in eylem önerisinden derledim.) | Mert (liste ve dal takibi), Enes ve Kübra (eylem takibi, PO kabulü ve ara kontrol). Her üye kendi işinin satırını günceller. | 11 Aralık kapanışında Sprint 4 işlerine uygulanır; sonraki ekip çalışmalarında Planning'den itibaren kullanılır. | Kapanışta Done olan her işin PR, kontrol sonucu, PO kabulü ve pano kaydı tam olur. Sonuç sütununda "Bekliyor" kalan Done iş ve birleşmiş ama silinmemiş dal kalmaz. Her story için yalnız 1 açık PR ve 0 erken Done kaydı olur; PR açılışında referans/link kontrolü tamamlanır. develop, #78 ile main'e alınır. |
 
 # 5 RİSK TAKİBİ
 
@@ -86,10 +89,10 @@ Enes ortak Risk Kayıt Defteri’ni takip eder. Sprint 3’ün sekiz risk kaydı
 | Risk | Takip konusu | Skor | Sorumlu ve sonraki adım |
 | --- | --- | --- | --- |
 | R07 | Paylaşım kararı ile uygulama çıktısı ve kontrolün eşleşmesi | 12 | 11 Aralık SM kontrolüm: US-21’in tek sürümü #63 ile develop’a birleşti. Kübra’nın 3/3 bağımsız kontrolü ve Jira PO kabulü tamam; kart Done. Sprint 4 değişiklik çıktısının kontrolü tamamlandı; R07’nin geçmiş skoru korunuyor. |
-| R08 | S1/S2 teslim bağlantıları ve hocanın erişim teyidi | 8 | Eray ve Esat geçmiş teslim bilgisini iletir; bağlantıları ben eşleştiririm. |
-| R09 | US-20 eklenince oluşan 21 SP ve Enes’te 15 SP yükü nedeniyle gecikme riski. 8 Aralık’ta PO kararı uygulandı: kapsam 16 SP, Enes’te 10 SP; kalan bağımsız kontrollerin yetişmesi izleniyor. | 12 (O3 × E4) | 11 Aralık SM kontrolüm: Kapsam 8 iş / 16 SP. Tüm ürün kontrolleri ve PO kabulleri tamam; #63/#77 birleşti, Jira’da 8 Done var. US-20 sprint dışında korunuyor. R09’un geçmiş skoru korunur; nihai sonuç gerçek sprint kapanışında kaydedilecek. |
+| R08 | S1/S2 teslim bağlantıları ve hocanın erişim teyidi | 8 | Esat 11 Aralık’ta S1/S2 çıktılarının develop/sprintler/s1 ve s2 altında olduğunu ve SevgiAkten hesabının depoya eriştiğini bildirdi. Varsa ayrı resmî teslim bağlantısını Eray’dan bekliyorum; depo erişim beyanı ile dersin teslim kaydını ayrı izliyorum. |
+| R09 | US-20 eklenince oluşan 21 SP ve Enes’te 15 SP yükü nedeniyle gecikme riski. 8 Aralık’ta PO kararı uygulandı: kapsam 16 SP, Enes’te 10 SP; kalan bağımsız kontrollerin yetişmesi izleniyor. | 12 (O3 × E4) | 11 Aralık 23.51 kapanışım: 8 iş / 16 SP tamam, tamamlanmamış sprint işi yok. US-20 PO kararıyla sprint dışında korunuyor. Tüm kontroller, PO kabulleri ve #63/#77 birleşmeleri tamam. R09’un gerçekleşen sonucu bu kapsamla kaydedildi; geçmiş skoru değiştirmedim. |
 
-Ortak defterin S3 kapanış kopyası PR #64’te. R09 açılış skoru 12’dir. US-20’nin eklenmesiyle Enes’in yükü 15 SP’ye çıkmıştı. Kübra’nın 8 Aralık’ta kaydettiği 6 Aralık kararını uygulayıp US-20’yi Product Backlog’a aldım; kapsam 8 iş / 16 SP, Enes’in yükü 10 SP oldu. 11 Aralık’ta kalan kontroller, PO kabulleri ve #63/#77 birleşmeleri tamamlandı; Jira’da 8 iş Done. Taslak ve önceki inceleme korunur. Geçmiş skoru değiştirmedim; nihai sonucu gerçek kapanış kaydıyla eşitleyeceğim.
+Ortak defterin S3 kapanış kopyası PR #64’te. R09 açılış skoru 12’dir. US-20’nin eklenmesiyle Enes’in yükü 15 SP’ye çıkmıştı. Kübra’nın 8 Aralık’ta kaydettiği 6 Aralık kararını uygulayıp US-20’yi Product Backlog’a aldım; kapsam 8 iş / 16 SP, Enes’in yükü 10 SP oldu. 11 Aralık’ta kalan kontroller, PO kabulleri ve #63/#77 birleşmeleri tamamlandı; Jira’da 8 iş Done. Taslak ve önceki inceleme korunur. Geçmiş skoru değiştirmedim; nihai sonucu Jira’daki 11 Aralık 23.51 kapanışıyla eşitledim: 8 tamamlanan iş ve 16 SP.
 
 # 6 KRİZ DEĞİŞİKLİĞİ KAYDI
 
@@ -153,4 +156,4 @@ Abdülkadir Güneş bireysel değerlendirmem, 11 Aralık 2026. 9 Aralık'taki s�
 
 4. Servant Leadership: Dinleme, empati, ikna, topluluk oluşturma ve engelleri kaldırma ilkelerini kullanırım. Kararı otoriteyle değil gerekçeyle verdiririm. Projemizde hocanın dal yapısı uyarısından sonra develop'a birleşmiş 42 dalı commit kaybı olmadan temizledik, birleşen dalların otomatik silinmesini açtık ve feature/ ile fix/ isim kuralını önerdik.
 
-Kaynaklar: [Birleştirdiğim US-18/19/21 çıktıları, PR #63](https://github.com/DU-YBS471-KKY/kutuphane-kaynak-yonetimi/pull/63), [Birleştirdiğim KKY-27 çıktısı, PR #77](https://github.com/DU-YBS471-KKY/kutuphane-kaynak-yonetimi/pull/77), [Esat’ın bağımsız kontrol kaydı](https://github.com/DU-YBS471-KKY/kutuphane-kaynak-yonetimi/pull/63#issuecomment-7621461695), [Kadir’in rapor katkısı, PR #79](https://github.com/DU-YBS471-KKY/kutuphane-kaynak-yonetimi/pull/79), [US-20 PO kapsam kararı](https://dagdelen41.atlassian.net/browse/KKY-18).
+Kaynaklar: [Jira Sprint Report](https://dagdelen41.atlassian.net/jira/software/c/projects/KKY/boards/2/reports/sprint-retrospective?sprint=4), [PR #63](https://github.com/DU-YBS471-KKY/kutuphane-kaynak-yonetimi/pull/63), [PR #77](https://github.com/DU-YBS471-KKY/kutuphane-kaynak-yonetimi/pull/77), [Kadir’in son kriz katkısı, PR #81](https://github.com/DU-YBS471-KKY/kutuphane-kaynak-yonetimi/pull/81).
