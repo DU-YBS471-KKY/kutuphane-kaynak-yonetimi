@@ -1,49 +1,51 @@
-# Sprint 4 güncel çalışma ve görev sırası
+# Sprint 4 güncel durum ve kapanış sırası
 
-Mert Seçkin — 11 Aralık 2026. Sprint 4 ara kaydı; gerçek kapanış henüz yapılmadı.
+Mert Seçkin — 11 Aralık 2026. Sprint 4 ara kaydı; ürün işleri tamamlandı, gerçek sprint kapanışı henüz yapılmadı.
 
-Sprint 4, 27 Kasım 23.09–11 Aralık 23.55 (Türkiye) aralığında aktif. PO Kübra, SM benim.
+Sprint 4: **27 Kasım 23.09–11 Aralık 23.55, Türkiye saati**. PO Kübra Şen, SM benim.
 
-## 11 Aralık’ta tamamladığım işlemler
+Jira’da **8 iş Done, 16/16 SP tamam**. Kapsam 5 Story ve 3 bug. Trello’da 20 Story Tamamlandı’da; yalnız US-20 Product Backlog’da. US-20’nin önceki taslağı ve Eray’ın incelemesi korunur; Sprint 4 teslimine dahil değildir. Sprint henüz kapatılmadı.
 
-Kadir’in [#79](https://github.com/DU-YBS471-KKY/kutuphane-kaynak-yonetimi/pull/79) katkısını üç dosyanın farkları üzerinden inceledim, onayladım ve mevcut rapor dalına birleştirdim. Kadir’in 15 günlük satırını ve üç retro görüşünü ortak belgeye kendi beyanıyla aktardım. Diğer üyelerin günlüklerini korudum. Esat’ın US-18 (4/4) ve US-19 (3/3) bağımsız kontrolleri tamam; sonuçları Review ve görev/bekleme tablosunda güncelledim.
+## Tamamladığım işler
 
-10 Aralık’ta projede çalışmadım; bunu günlüğe kaydettim. 11 Aralık Daily kaydımı ve kendi retro önerilerimi yazdım. [Kriz Simülasyonu #2 değerlendirmemi](mert-kriz-simulasyonu-2.md) paylaşılan ders slaytı görselindeki dört soruya göre hazırladım. Sınıf uygulamasına katılmadım; yanıt 11 Aralık tarihli bireysel değerlendirmemdir. Kurgusal REST/GraphQL anlaşmazlığı, projemizde gerçekleşmiş olay veya alınmış teknoloji kararı değildir.
+Kübra’nın kontrol ve PO kabullerini doğrulayıp #77’yi develop’a merge commit ile birleştirdim. Esat’ın US-18 için dört ve US-19 için üç gözlemini, kendi Jira/PR kayıtlarına atıfla test dosyalarına aktardım; kontrolün sahibi Esat’tır. Sonuç aktarımı gereksinim veya tasarım değişikliği değildir. Ardından onaylı #63’ü aynı yöntemle develop’a birleştirdim.
 
-Jira’da **4 Done, 4 In Progress** var. Güncel kapsam **5 Story / 16 SP + 3 bug = 8 iş**; Enes’te 10 SP. Done: US-16, US-17, KKY-28 ve KKY-29. In Progress: US-18, US-19, US-21 ve KKY-27. US-20 Product Backlog’da; önceki taslağı ve Eray’ın incelemesi korunuyor. Trello’da bu üç Story ilerlemede, US-20 Backlog’da; ders bug’ları Jira’da izlenir.
+KKY-16, KKY-17, KKY-26 ve KKY-27’yi Jira’da Done’a; US-18/19/21’i Trello’da Tamamlandı’ya aldım. Review, risk ve kriz değişikliği takibindeki eski beklemeleri güncelledim. Ortak raporun son Word kopyasını ve bu Markdown dosyalarını aynı rapor dalında eşitledim.
+
+Kadir’in #79’daki günlük ve retro katkısı korunuyor. Kübra ve Eray’ın görüşleri ile bu çalışma sırasında Esat’ın rapora eklediği üç retro görüşü arşive alındı. Kendi 11 Aralık Daily kaydımı gerçekleşen işlemlerle güncelledim; diğer üyelerin çalışma beyanlarını değiştirmedim. Enes’in boş kayıtlarını doldurmadım; ortak retro kararını ekip adına vermedim.
+
+## Kişi ve bekleme sırası
 
 | Kişi | Şimdi yapacağı | Neyi veya kimi bekliyor |
 | --- | --- | --- |
-| Mert | 11 Aralık’ta #79’u inceleyip onayladım ve rapor dalıma birleştirdim. Kadir’in günlüklerini aktardım. Esat’ın US-18/19 için 7/7 kontrol sonucunu, kendi Daily ve retro kaydımı ve Kriz Simülasyonu #2 değerlendirmemi rapora ekledim. Kapanış kanıtlarını mevcut listeye göre tamamlayacağım. | #76’nın güncel rapor kopyası için Kübra’nın incelemesini bekliyorum. US-18/19 kontrolü tamam; US-21 ve KKY-27 kontrolü ile ürün kabulleri Kübra’da. Nihai kapanış, gerçekleşen sonuçlara göre yapılacak. |
-| Kübra | US-16/17 kabulü tamam. #76’nın güncel raporunu inceler; #63’te US-21’i ve #77’de KKY-27’nin altı senaryosunu bağımsız kontrol eder. Esat’ın US-18 (4/4) ve US-19 (3/3) sonuçlarına göre ürün kabullerini değerlendirir. | US-18/19 için Esat’ı artık beklemiyor; Esat sonuçları 11 Aralık’ta kaydetti. #76 incelemesi son rapor güncellemesi üzerinden yapılacak. Yeni bulgu çıkarsa ilgili yazardan düzeltme ister. |
-| Eray | #62 ve #69 incelemeleri tamam. 6 saat kapasitesini 29 Kasım’da teyit etti. Esat’la S1/S2 teslim ve erişim bilgisini netleştirir. 7 Aralık’ta korunmasını istediği eski patch-1 dalını Kadir’le değerlendirir. | US-20 için devir yanıtı beklenmiyor; sorumlu Enes. Eski dal için Kadir’le, teslim bilgisi için Esat’la eşleştirme yapılacak. |
-| Esat | KKY-27 için #77’yi açtı, kod kutusu biçimini düzeltti ve Jira’yı Devam Ediyor yaptı. 6 saat kapasitesini ve Daily kayıtlarını yazdı. 11 Aralık’ta US-18 (4/4) ve US-19 (3/3) kontrollerini tamamlayıp #63’ü onayladı. Sonuç dosyalarını kendi gözlemleriyle eşitler. | US-18/19 kontrolü için Enes’i beklemiyor. KKY-27’nin kontrolü ve kabulü için Kübra’yı bekliyor. S1/S2 teslim bilgisini Eray’la netleştirecek. |
-| Kadir | Günlüklerini, KKY-27 Review güncellemesini ve retro görüşünü #79’da hazırladı; ben inceleyip rapor dalına birleştirdim. #78 develop → main sürüm PR’ını taslak açtı. Nihai Review ve kapanış kanıtlarını benimle tamamlar. | #79 için incelemem tamamlandı; kayıtları ortak rapora aktardım. #78, kalan çıktıların kabulü ve sprint kapanışı sonrasında değerlendirilecek. Kriz Simülasyonu #2 için kendi sınıf yanıtını paylaşabilir. |
-| Enes | US-18/19/21’in tek sürümünü #63’te topladı; #68/#70 kapalı. Esat’ın dört düzeltme isteği tamamlandı ve Esat #63’ü onayladı. US-18 tarih örneği kabulü engellemeyen gösterim notu olarak kaydedildi. Kübra’yla retro görüşlerini toplar. US-20 Product Backlog’da kalır. | US-18/19 için Esat’ın kontrolü tamam. US-21 kontrolü, ürün kabulleri ve #63 incelemesi için Kübra’yı bekliyor. Yeni bulgu çıkarsa düzeltir; retro hazırlığı paralel yürür. |
+| Mert | #77 ve #63’ü develop’a birleştirdim. Esat’ın US-18/19 için yedi gözlemini kendi kayıtlarına atıfla test dosyalarına aktardım. Jira ve Trello’yu eşitledim. Review, risk/kriz takibi, Daily ve rapor kopyalarını güncelliyorum; kapanış kanıtlarını tamamlayacağım. | Ürün kontrolü, PO kabulü veya ürün PR birleşmesi beklemiyorum. Enes’in retro görüşü, ortak eylem teyidi ve Eray/Esat’ın S1/S2 erişim bilgisi açık. Güncel rapor arşivini, gerçek kapanışı ve #78 sürüm aktarımını Kadir’le tamamlayacağım. |
+| Kübra | 11 Aralık’ta US-21’in 3 ve KKY-27’nin 6 bağımsız kontrolünü tamamladı; US-18/19/21 ve KKY-27’yi Jira’da kabul etti, #63/#76/#77’yi onayladı. Daily, retro ve Kriz Simülasyonu #2 değerlendirmesi raporda. Enes’le ortak retro eylemini netleştirir. | Ürün kabulü için beklediği kontrol yok. Ortak retro eylemi için Enes’in görüşünü ve ekip teyidini bekliyor. |
+| Eray | #62/#69 incelemeleri ve retro görüşü tamam. Esat’la S1/S2 teslim bağlantılarını ve hocanın erişimini netleştirir; eski patch-1 dalını Kadir’le değerlendirir. | Bu takipler için sprintin kapanmasını beklemesi gerekmiyor. Teslim bilgisi için Esat’la, eski dal için Kadir’le eşleştirme yapacak. |
+| Esat | KKY-27 çıktısı #77 ile birleşti ve Jira’da Done. US-18 (4/4) ve US-19 (3/3) kontrollerini tamamladı; yedi gözlemini ben kaynaklarıyla test dosyalarına aktardım. Üç retro görüşü raporda. Eray’la S1/S2 teslim/erişim bilgisini netleştirir. | Kontrol, ürün kabulü, Jira kapanışı ve bireysel retro katkısı tamam. Eray’la S1/S2 teslim/erişim takibine hemen devam edebilir. |
+| Kadir | #79’daki günlük ve retro katkısı rapor dalına alındı. Nihai Review ve kapanış kanıtlarını benimle kontrol eder. #78 develop → main sürüm PR’ını sprint kapanışı ve güncel rapor arşivi sonrası sonuçlandırır. | Kalan ürün birleşmeleri tamam. #78 için güncel rapor arşivini ve gerçek sprint kapanışını bekliyor; Review/kanıt kontrolü paralel yapılabilir. |
+| Enes | US-18/19/21 #63 ile develop’a birleşti; bağımsız kontroller ve Kübra’nın PO kabulleri tamam. Eksik Daily kayıtlarını ve retro görüşünü kendi çalışmasına göre doldurur; Kübra’yla ortak eylemi netleştirir. US-20 Product Backlog’da kalır. | Ürün işleri için Esat veya Kübra’yı beklemiyor. Retro eylemi için ekip görüşlerini toplar; US-20’nin yeni takvimi PO ile ayrıca planlanacak. |
 
-## Kalan sıra ve bağımsız işler
+## Kalan kapanış adımları
 
-1. Kübra #63’te US-21’in üç senaryosunu, #77’de KKY-27’nin altı senaryosunu kontrol eder. Esat’ın US-18/19 sonuçlarına göre ürün kabullerini değerlendirir. US-18/19 kontrolü için Esat tekrar beklenmez.
-2. Esat, yayımladığı yedi gözlemi test dosyalarının hâlâ Bekliyor olan Sonuç alanlarıyla eşitler; sonuçların sahibi Esat’tır. US-18’in 8 gün örneğinde 08.12 iadesinin açık yazılması Esat tarafından kabulü engellemeyen gösterim notu olarak kaydedildi.
-3. Bu güncel Word/Markdown kopyası aynı #76 üzerinden Kübra’nın incelemesine sunulur. Onay gelmeden #76 birleştirilmez. #63 için Esat’ın onayı, henüz kontrol edilmeyen US-21’in PO kabulü yerine geçmez.
-4. Enes ve Kübra diğer üyelerin retro görüşlerini toplar; ortak eylemin sorumlu, takvim ve başarı ölçütünü ekiple teyit eder. Kadir ve benim görüşlerim hazır. Eray ve Esat S1/S2 teslim bağlantılarını ve hocanın erişimini netleştirir.
-5. Gerçek kapanışta Review sonuçları ve [kanıtlar](kanit-takip.md) tamamlanır. Bitmeyen iş varsa PO kararıyla yeni yeri belirlenir; Done yapılmaz. [#78](https://github.com/DU-YBS471-KKY/kutuphane-kaynak-yonetimi/pull/78) develop → main sürüm PR’ı taslak kalır; kapanış ve uygun onaylardan sonra Kadir’le değerlendirilir, sürüm etiketi hazırlanır.
+1. Enes kendi Daily ve retro görüşünü tamamlar. Enes ve Kübra ortak eylemin sorumlu, takvim ve başarı ölçütünü ekiple teyit eder. Esat’ın kontrol sonuçlarını ayrıca dosyalara aktarması gerekmiyor; bu aktarımı tamamladım.
+2. Eray ve Esat S1/S2 teslim bağlantılarını ve hocanın erişimini netleştirir. Bu eski teslim takibi ürün PR’larının birleşmesini beklemiyor. Eray’ın korunmasını istediği eski patch dalı Kadir’le değerlendirilir.
+3. Ben ve Kadir nihai Review’u kontrol ederiz. Board ve iş akışı kanıtları ile gerçek kapanış sonrası Sprint Report, Burndown, Velocity ve dönem CFD’si [kanıt listesine](kanit-takip.md) göre tamamlanır. Kapanış görüntüleri henüz bu arşive eklenmedi.
+4. Güncel rapor kopyası mevcut [#76](https://github.com/DU-YBS471-KKY/kutuphane-kaynak-yonetimi/pull/76) üzerinden ilerler. Kübra önceki rapor commit’ini 11 Aralık’ta onayladı; bu güncelleme yeni kabul, birleşme ve pano kayıtlarını, son ekip görüşlerini içerir. Ürün işleri için yeniden kontrol istenmez.
+5. [#78](https://github.com/DU-YBS471-KKY/kutuphane-kaynak-yonetimi/pull/78) develop → main sürüm PR’ı taslak kalır; gerçek kapanış ve rapor arşivi sonrasında Kadir’le değerlendirilir. Yeni bir sürüm PR’ı açılmaz.
 
-## Dal ve kayıt düzeni
+## Kapsam ve kayıt açıklaması
 
-Günlük başına yeni rapor dalı açmadım; docs/sprint-4-rapor ve #76 üzerinden ilerliyorum. #68/#70 kapalı; kaynak dalları benzersiz içerik kontrolünden sonra temizlenebilir. Eray’ın 7 Aralık’ta korunmasını istediği dal duruyor. Yalnız dal sayısını azaltmak için devam eden çalışma silinmez.
-
-Benim 6 saatim kalan iş yükü tahminidir; gerçekleşen saat değildir. Kadir ve Esat’ın 6 saat kapasite teyitleri raporda korunur. Ekip arkadaşlarının çalışma beyanlarını kendi adıma yazmadım. Bu projedeki kontroller belge ve akış üzerindedir; çalışan uygulamada test yapılmadı.
+Kontroller belge ve akış üzerindedir; çalışan uygulamada test yapılmadı. US-18’in 8 gün örneğinde iade tarihinin açık yazılması, Esat’ın kabulü engellemeyen gösterim notu olarak korunur. Mert’in 6 saati kalan iş yükü tahminidir; gerçekleşen çalışma saati değildir. Kriz Simülasyonu #2 değerlendirmemi 11 Aralık’ta ders görselinden hazırladım; sınıf uygulamasına katılmadım. Kurgusal REST/GraphQL anlaşmazlığı gerçek proje olayı veya teknik karar olarak kaydedilmez. Kübra’nın ayrı bireysel değerlendirmesi ortak Review/Word kopyasında kendi adıyla korunur.
 
 ## Dosyalar
 
-- [Planning ve kapsam](planning.md)
+- [Planning](planning.md)
 - [Daily](daily.md)
-- [Review, retro, risk ve iki kriz kaydı](review.md)
-- [Üye bazında retro görüşleri](retro.md)
+- [Review, risk ve iki kriz kaydı](review.md)
+- [Üye bazında retro](retro.md)
 - [Kriz Simülasyonu #2 bireysel değerlendirmem](mert-kriz-simulasyonu-2.md)
-- [Ortak raporun güncel Word kopyası](Sprint_4_Raporu.docx)
-- [Kapanış kanıtlarının sırası](kanit-takip.md)
+- [Güncel Word kopyası](Sprint_4_Raporu.docx)
+- [Kapanış kanıt listesi](kanit-takip.md)
 
 
-Kaynaklar: [Kadir’in rapor katkısı ve onayım, PR #79](https://github.com/DU-YBS471-KKY/kutuphane-kaynak-yonetimi/pull/79), [Esat’ın 7/7 bağımsız kontrolü](https://github.com/DU-YBS471-KKY/kutuphane-kaynak-yonetimi/pull/63#issuecomment-7621461695), [KKY-27 çıktısı, PR #77](https://github.com/DU-YBS471-KKY/kutuphane-kaynak-yonetimi/pull/77), [US-20 PO kapsam kararı](https://dagdelen41.atlassian.net/browse/KKY-18).
+Kaynaklar: [Birleştirdiğim US-18/19/21 çıktıları, PR #63](https://github.com/DU-YBS471-KKY/kutuphane-kaynak-yonetimi/pull/63), [Birleştirdiğim KKY-27 çıktısı, PR #77](https://github.com/DU-YBS471-KKY/kutuphane-kaynak-yonetimi/pull/77), [Esat’ın bağımsız kontrol kaydı](https://github.com/DU-YBS471-KKY/kutuphane-kaynak-yonetimi/pull/63#issuecomment-7621461695), [Kadir’in rapor katkısı, PR #79](https://github.com/DU-YBS471-KKY/kutuphane-kaynak-yonetimi/pull/79), [US-20 PO kapsam kararı](https://dagdelen41.atlassian.net/browse/KKY-18).

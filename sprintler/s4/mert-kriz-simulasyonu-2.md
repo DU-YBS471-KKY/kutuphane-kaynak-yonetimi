@@ -1,4 +1,4 @@
-Mert Seçkin — 11 Aralık 2026. Sprint 4 ara kaydı; gerçek kapanış henüz yapılmadı.
+Mert Seçkin — 11 Aralık 2026. Sprint 4 ara kaydı; ürün işleri tamamlandı, gerçek sprint kapanışı henüz yapılmadı.
 
 # 7 TAKIM VE KRİZ YÖNETİMİ — KRİZ SİMÜLASYONU #2
 
@@ -27,5 +27,3 @@ Aktif dinleme ve empatiyle iki görüşün dayanağını anlamaya çalışırım
 Önerdiğim sıra: Ortak karar ölçütlerini belirlemek → seçenekleri karşılaştırmak → gerekirse kısa araştırma yapmak → gerekçeli teknik kararı kaydetmek → PO’ya kapsam/takvim etkisini bildirmek → sonucu izlemek. Bu sıra senaryoya yönelik önerimdir; ekipçe alınmış karar veya yapılmış toplantı kaydı değildir. Slayttaki “Review’a dört gün” bilgisi mevcut Jira sprint tarihimizi değiştirmez.
 
 Kaynak: “Kriz Simülasyonu #2: Sınıf İçi Uygulama” slaytı; 11 Aralık’ta paylaşılan ders görseli. Slaytta yanıtların dönem projesinin “Takım ve Kriz Yönetimi” bölümünde puanlamaya dahil edileceği belirtiliyor.
-
-Bu raporun durum ve aktarım notlarını ben güncelledim. Daily ve retro bölümlerindeki her kayıt, adı yazılı üyenin beyanıdır; bağımsız kontrol ve ürün kabulü ilgili üye tarafından kaydedilir.
