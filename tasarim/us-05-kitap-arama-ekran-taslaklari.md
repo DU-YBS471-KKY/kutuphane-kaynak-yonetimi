@@ -28,6 +28,8 @@
 | Uyarı/Bilgi Alanı:                                    |
 | (!) "Aradığınız kriterlere uygun kitap bulunamadı."   |
 +-------------------------------------------------------+
+```
+
 
 ## 2. KKY-27 Düzeltmesi: Başlıkla Arama Kuralları
  
