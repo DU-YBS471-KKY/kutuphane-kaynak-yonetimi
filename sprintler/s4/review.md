@@ -20,9 +20,11 @@ Mert Seçkin — 9 Aralık 2026. Sprint 4 ara kaydı; sprint kapanışı henüz 
 | KKY-17 / US-19 | #63/#68’de tahsilat tasarımı ve üç senaryo var. Test dosyasındaki T01–T03 referansları, tasarımın M01–M03 bölümleriyle eşitlenmeli; tek sürüm üzerinden kontrol yapılmalı. | Esat’ın bağımsız kontrolü bekleniyor | Kontrol sonrası | Jira, Trello ve test/us-19-kontrol.md üzerinde Devam Ediyor durumuna çekildi; inceleme/kabul bekleniyor. |
 | KKY-18 / US-20 (sorumlu Enes) | #69 develop'a birleşti; docs/gereksinimler/enes-us-18-21-hazirlik.md, test/us-20-kontrol.md ve tasarim/us-20-aylik-en-cok-okunanlar-raporu.md hazırlandı/güncellendi. | Eray 1 Aralık: kabul kriteri kontrolü ve onay | Kübra’nın 8 Aralık’ta kaydettiği 6 Aralık ara kararı: Product Backlog. Sprint 4 kabul edilmiş teslimine dahil değil. | Sprint 4 dışında, Product Backlog’da. Jira çalışma durumu In Progress; önceki çıktı korunuyor. Yeni sprint/bitiş yeniden planlanacak. |
 | KKY-26 / US-21 | 8 Aralık kontrolüm: #70 artık yalnız US-21 tasarım/test dosyalarını içeriyor. #63/#70’teki sürümler tekleştirilecek. Kriter numaraları Jira’ya göre 1: açık onay, 2: yalnız kitap adı/yazar ve kişisel veri aktarılmaması, 3: harici hesap bağlanmaması olarak eşitlenecek. | Kübra incelemesi / kontrolü bekleniyor | Bulgular sonrası | Devam Ediyor; kontrol dosyası ve pano durumu eşitlendi |
-| KKY-27 | fix/kky-27-baslik-arama dalında çözüm eki ve altı senaryo hazır; PR henüz yok | Henüz yok | Hazırlık ve kontrol sonrası | Jira To Do; hazırlık dalında hazır, PR ve bağımsız kontrol bekliyor |
+| KKY-27 | #77 açık. Esat 10 Aralık'ta US-05 tasarımına KKY-27 eki ve test/kky-27-baslik-arama-kontrol.md'de altı senaryo hazırladı. | Kübra'nın #77 incelemesi bekleniyor | Kontrol sonrası | 11 Aralık: Jira Devam Ediyor, PR #77 incelemede |
 | KKY-28 | #72; 5 Aralık develop’a birleşti | Mert, 5 Aralık: 4/4 belge ve akış kontrolü uyumlu | Kübra, 5 Aralık: PO kabulü Jira’da kayıtlı | Done — 7 Aralık; belge/akış kapsamında kapandı |
 | KKY-29 | #61; 5 Aralık develop’a birleşti | Kübra, 5 Aralık: 5/5 belge/akış kontrolü uyumlu; gözlemleri 7 Aralık’ta dosyaya aktardım | Kübra, 5 Aralık: PO kabulü Jira’da kayıtlı | Done — 7 Aralık; sonuçlar #74 ile 8 Aralık’ta develop’a birleşti. |
+
+11 Aralık ara kontrolüm, Kadir: Jira'da 8 iş ve 16 SP var. US-16, US-17, KKY-28 ve KKY-29 Tamam. US-18, US-19, US-21 ve KKY-27 Devam Ediyor. US-18 ve US-19 için Esat'ın, US-21 ve KKY-27 için Kübra'nın kontrolü bekleniyor. #63 ve #77 açık. develop → main aktarımı için #78 taslak olarak açıldı. Nihai sonuç ve devreden işler kapanışta Mert'le birlikte kaydedilecek.
 
 ## 3.2 Demo ve geri bildirim
 
@@ -49,21 +51,21 @@ Sprint sonunda herkes kendi görüşünü verir. Görüşler ve üzerinde anlaş
 
 | Madde | Öneren |
 | --- | --- |
-|  |  |
+| Bir iş başka üyenin bağımsız kontrolü ve PO kabulü olmadan Done yapılmasın. US-16, US-17 ve KKY-28 bu sırayla kapandı. | Kadir |
 |  |  |
 
 ## 4.2 İyileştirilecekler
 
 | Madde | Öneren |
 | --- | --- |
-|  |  |
+| 27 Kasım–2 Aralık arasında projede çalışmadım. PR #62 incelemem 3 Aralık'a kaldı ve US-16, US-17 bekledi. İncelemelere aynı gün bakacağım. | Kadir |
 |  |  |
 
 ## 4.3 Denenecekler
 
 | Madde | Öneren |
 | --- | --- |
-|  |  |
+| Dallar feature/us-xx ve fix/kky-xx kuralıyla açılsın, birleşen dal otomatik silinsin. Sprint sonunda develop PR ile main'e alınıp sürüm etiketi konsun. | Kadir |
 |  |  |
 
 | Eylem | Sorumlu | Takvim | Kontrol ve başarı ölçütü |
