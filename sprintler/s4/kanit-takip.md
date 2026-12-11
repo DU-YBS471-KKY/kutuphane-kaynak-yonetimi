@@ -1,8 +1,8 @@
 # Sprint 4 kapanış kanıtları
 
-Mert Seçkin — 9 Aralık 2026. Bu dosya hazırlık ve takip listemdir; görüntülerin alındığı veya sprintin kapandığı anlamına gelmez.
+Mert Seçkin — 11 Aralık 2026. Bu dosya hazırlık ve takip listemdir; görüntülerin alındığı veya sprintin kapandığı anlamına gelmez.
 
-Sprint 4: **27 Kasım 23.09–11 Aralık 23.55, Türkiye saati**. 9 Aralık kontrolümde kapsam 8 iş / 16 SP; durum 4 Done, 3 In Progress, 1 To Do. Bu değerler nihai sonuç değildir. Sprint bitişi ile dersin final teslim tarihi aynı şey değildir.
+Sprint 4: **27 Kasım 23.09–11 Aralık 23.55, Türkiye saati**. 11 Aralık kontrolümde kapsam 8 iş / 16 SP; durum 4 Done, 4 In Progress. Bu değerler nihai sonuç değildir. Sprint bitişi ile dersin final teslim tarihi aynı şey değildir.
 
 ## Yönergede istenenler ve ekip ekleri
 
@@ -24,7 +24,7 @@ Raporlara erişim: [Jira Reports](https://dagdelen41.atlassian.net/jira/software
 
 ## Kapanışta uygulayacağım sıra
 
-1. Enes’in dosyaları, Esat/Kübra’nın bağımsız kontrolleri ve Kübra’nın ürün kabulleri üzerinden işlerin gerçek son durumunu doğrulayacağım. Bitmeyen işi Done yapmayacağım.
+1. Enes’in dosyaları, Esat’ın tamamlanan US-18/19 kontrolleri, Kübra’nın US-21/KKY-27 kontrolleri ve ürün kabulleri üzerinden işlerin gerçek son durumunu doğrulayacağım. Bitmeyen işi Done yapmayacağım.
 2. Kadir’le Review’u güncelleyeceğim; tamamlanan ve devreden işleri, gerçek kapsam değişikliklerini ve mevcut retro aksiyonlarını kaydedeceğim. Bitmeyen işlerin yeni yeri PO kararıyla belirlenecek. Sprintin kapanması her işin zorunlu olarak bitmiş olduğu anlamına gelmez.
 3. Aktif Board kanıtını alıp gerçek kapanış işlemini uygun zamanda yapacağım. Şu anda sprinti kapatmıyorum; planlanan bitiş 11 Aralık 23.55.
 4. Kapanış sonrası Sprint Report/Burndown/Velocity ve dönem sonu CFD’yi kontrol edip Review eklerini tamamlayacağım. Sprint Report’taki gerçekleşen değerler esas alınacak.
