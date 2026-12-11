@@ -143,4 +143,14 @@ Kübra Şen (Product Owner) bireysel değerlendirmem, 11 Aralık 2026. Slayttaki
 
 4. Servant Leadership: Kararı dayatmak yerine ekibin önündeki engelleri kaldırırım. Belirsiz ürün sorularını hemen yanıtlar, gereken bilgiyi sağlar, iki görüşü de dinleyerek ekibin kararı sahiplenmesine alan açarım.
 
+Abdülkadir Güneş bireysel değerlendirmem, 11 Aralık 2026. 9 Aralık'taki sınıf uygulamasına katıldım. Senaryo kurgusaldır, yanıtlarımı projemizde yaşadığımız benzer durumlarla destekledim.
+
+1. Tuckman aşaması: Ekip Storming aşamasındadır. Görüş ayrılığı taraflaşmaya dönüşmüş ve ortak karar kuralı yoktur. Sprint 3'te benim US-11–13 dosyalarımla Kübra'nın US-14–15 dosyaları arasında rezerve kopya ve örnek veri çelişkisi çıktığında da benzer bir aşamadaydık. Sprint 3 retrosunda kuralların ve ortak örnek verinin Planning'de yazılı netleşmesine karar vererek Norming'e geçmeyi hedefledik.
+
+2. Çatışma yönetimi: İşbirliği yaklaşımını seçerim. Tartışmayı Daily'den çıkarır, iki seçeneği aynı ölçütlerle karşılaştırırım: ekibin bilgisi, projenin ihtiyacı, bakım yükü ve kalan dört gün. Süre içinde uzlaşma çıkmazsa karar verilir ve ekip kararın arkasında durur. Projemizde Kübra bulguları Issue #50'ye gerekçesiyle yazdı, karar ölçütü olarak Eray'ın 21 Kasım PO kararı alındı, düzeltme PR #52 ile yapıldı ve karşılıklı bağımsız kontrolde 46 senaryonun 46'sı uyumlu çıktı.
+
+3. Güç/İlgi matrisi: Senaryodaki PO yüksek güç ve yüksek ilgi grubundadır, yakından yönetilir. Her gün kısa durum bilgisi, net karar tarihi ve iki seçeneğin iş değerine etkisi paylaşılır. Projemizde PO kararları PR yorumlarına yazılı alındı. Kriz talebi KKY-26 olarak Sprint 4'e taşındı ve Sprint 3'ün 18 SP'lik kapsamı korundu.
+
+4. Servant Leadership: Dinleme, empati, ikna, topluluk oluşturma ve engelleri kaldırma ilkelerini kullanırım. Kararı otoriteyle değil gerekçeyle verdiririm. Projemizde hocanın dal yapısı uyarısından sonra develop'a birleşmiş 42 dalı commit kaybı olmadan temizledik, birleşen dalların otomatik silinmesini açtık ve feature/ ile fix/ isim kuralını önerdik.
+
 Kaynaklar: [Birleştirdiğim US-18/19/21 çıktıları, PR #63](https://github.com/DU-YBS471-KKY/kutuphane-kaynak-yonetimi/pull/63), [Birleştirdiğim KKY-27 çıktısı, PR #77](https://github.com/DU-YBS471-KKY/kutuphane-kaynak-yonetimi/pull/77), [Esat’ın bağımsız kontrol kaydı](https://github.com/DU-YBS471-KKY/kutuphane-kaynak-yonetimi/pull/63#issuecomment-7621461695), [Kadir’in rapor katkısı, PR #79](https://github.com/DU-YBS471-KKY/kutuphane-kaynak-yonetimi/pull/79), [US-20 PO kapsam kararı](https://dagdelen41.atlassian.net/browse/KKY-18).
