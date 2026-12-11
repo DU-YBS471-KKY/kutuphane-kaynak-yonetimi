@@ -1,16 +1,16 @@
 # Sprint 4 Retrospektif
 
-Takip: Enes ve Kübra. Herkes sprint sonunda görüşünü yazar.
+Altı üyenin görüşü kaydedildi. Kübra, Enes’in önerisiyle ortak eylem satırını derledi ve 11 Aralık 23.28’de Slack’te ekipten son görüşleri istedi. Derleme tamam; tüm üyelerin ayrı ayrı teyidini almış gibi kaydetmedim.
 
 | Üye | Devam edilecek | İyileştirilecek | Denenecek |
-|---|---|---|---|
-| Mert |  |  |  |
-| Kübra |  |  |  |
-| Eray |  |  |  |
-| Esat |  |  |  |
-| Kadir |  |  |  |
-| Enes |  |  |  |
+| --- | --- | --- | --- |
+| Mert | Bağımsız kontrolün gözlemi, PO kabulü, PR birleşmesi ve pano durumu birlikte izlensin. US-16/17 ve KKY-28/29’da bu kayıtların eşleşmesi kapanışı netleştirdi. | Ortak rapor ile GitHub kopyaları farklı günlerde kalınca tamamlanan kontroller hâlâ bekleniyor görünüyordu. Durum değiştiğinde ilgili rapor satırını aynı gün güncellemeliyim. | Önerim: Kapanış öncesi kısa bir yazılı kontrol listesi kullanalım; her işin tek güncel PR’ı, kontrol sonucu, ürün kabulü ve pano durumu aynı yerde görülsün. Bu öneri henüz ekip kararı değildir. |
+| Kübra | İnceleme bulgularının PR yorumunda madde madde yazılıp aynı PR'da düzeltilmesi sürsün. #63'te Jira anahtarı, puan ve sürüm farkları bu yolla kapandı. | 28–30 Kasım, 2–4, 6–7 ve 9–10 Aralık'ta projede çalışmadım. Ürün kabulleri birkaç güne yığıldı; US-21 ve KKY-27 kontrolü son güne kaldı. İnceleme ve kabul isteklerini en geç ertesi gün yanıtlayacağım. | Kapsam riskini tarihli bir ara kontrolle yönetelim: Planning'de "şu tarihte şu koşul sağlanmazsa en düşük öncelikli iş Product Backlog'a döner" kuralı yazılsın. US-20 kararı bu sayede tartışmasız verildi. |
+| Eray | PO ve SM rol devrinin sorunsuz işlemesi, geçmiş ürün kararlarının (US-21 sınırlı paylaşım gibi) korunması ve Kübra'nın 6 Aralık ara değerlendirmesinde iş yükü riskini (R09) görüp US-20'yi Product Backlog'a alması gerçekçi bir kapsam yönetimiydi; bu sayede kalan işlerin kalitesi korundu. | 2–4 Aralık ve 6–11 Aralık arasında projeye vakit ayıramadım; bu yüzden eski patch-1 dalının değerlendirilmesi ve S1/S2 teslim erişim teyidi (R08) gibi açık takip maddeleri son güne sarktı. Ayrıca sprint içinde aynı işlerin farklı PR'larda (#63, #68, #70) birden fazla sürümle dağılması ek kontrol yükü çıkardı. | Her iş için en baştan tek güncel PR üzerinden ilerleyip eski/artık dalları (ör. patch-1) birleşme sonrası hemen temizleyelim; ayrıca Mert'in önerdiği kapanış öncesi tek ekranlık yazılı kontrol listesini ve R08 gibi teslim/erişim teyitlerini standart kapanış adımına ekleyelim. |
+| Esat | Hata ve hikâye çıktılarında (KKY-27, US-18, US-19) tasarım kuralları ile kontrol senaryolarının bağımsız kontrol ve PO kabulünden geçtikten sonra kapatılması düzeni korunsun. | PR'lardaki biçim ve bağlantı kontrolleri (kapanmayan kod blokları, Jira linkleri, merge çakışmaları) incelemeye açılmadan önce Preview sekmesinden kontrol edilmeli; böylece son gün ek düzeltme turu azalır. | Bağımsız kontrol yapan üye, gözlemlerini PR/Jira yorumuyla aynı anda ilgili test dosyasının Sonuç sütununa da işlesin; kapanışta ayrıca aktarım beklenmesin. |
+| Kadir | Bir iş başka üyenin bağımsız kontrolü ve PO kabulü olmadan Done yapılmasın. US-16, US-17 ve KKY-28 bu sırayla kapandı. | 27 Kasım–2 Aralık arasında projede çalışmadım. PR #62 incelemem 3 Aralık'a kaldı ve US-16, US-17 bekledi. İncelemelere aynı gün bakacağım. | Dallar feature/us-xx ve fix/kky-xx kuralıyla açılsın, birleşen dal otomatik silinsin. Sprint sonunda develop PR ile main'e alınıp sürüm etiketi konsun. |
+| Enes | Tasarım, gereksinim ve test dosyalarının madde numaraları ve Jira kabul kriterleriyle birebir eşleştirilerek bağımsız kontrole sunulması. | Aynı hikâyeye ait değişikliklerin birden fazla PR/dal yerine tek bir güncel PR üzerinde toplanması ve bağımsız kontrol/PO onayı tamamlanmadan pano durumlarının "Tamamlandı" olarak işaretlenmemesi. | PR açmadan önce kontrol listesi (çakışma, Jira linkleri ve bölüm referansları) ile ön kontrol yapılarak inceleme turlarının kısaltılması. |
 
-| Eylem | Sorumlu | Tarih | Kontrol ve başarı ölçütü |
-|---|---|---|---|
-|  |  |  |  |
+| Eylem | Sorumlu | Takvim | Kontrol ve başarı ölçütü |
+| --- | --- | --- | --- |
+| Kapanış kontrol listesi: Her iş tek dal ve tek güncel PR'dan ilerler. Her iş için PR, bağımsız kontrol sonucu (test dosyasının Sonuç sütununda), PO kabulü ve pano durumu tek tabloda aynı satırda izlenir. Birleşen dal hemen silinir; kapsam riski için Planning'de tarihli ara kontrol yazılır. Bağımsız kontrol ve PO onayı alınmadan kart Done yapılmaz. (4.3'teki önerilerle Enes'in eylem önerisinden derledim.) | Mert (liste ve dal takibi), Enes ve Kübra (eylem takibi, PO kabulü ve ara kontrol). Her üye kendi işinin satırını günceller. | 11 Aralık kapanışında Sprint 4 işlerine uygulanır; sonraki ekip çalışmalarında Planning'den itibaren kullanılır. | Kapanışta Done olan her işin PR, kontrol sonucu, PO kabulü ve pano kaydı tam olur. Sonuç sütununda "Bekliyor" kalan Done iş ve birleşmiş ama silinmemiş dal kalmaz. Her story için yalnız 1 açık PR ve 0 erken Done kaydı olur; PR açılışında referans/link kontrolü tamamlanır. develop, #78 ile main'e alınır. |
