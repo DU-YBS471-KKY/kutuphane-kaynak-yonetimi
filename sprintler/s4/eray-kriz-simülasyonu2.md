@@ -52,4 +52,12 @@ Bu krizde **Kaçınma (Avoiding)** stratejisi teslimatı doğrudan tehlikeye ata
 Bu krizi otoriteyle değil, ekibe hizmet ederek çözmek için şu ilkeleri öne çıkarırım:
 
 - **Aktif Dinleme (Listening) ve Empati (Empathy):** İki geliştiricinin de kendi teknik gerekçelerini (ör. REST'in sadeliği veya GraphQL'in esnekliği) savunurken aslında projeyi iyi yapmaya çalıştığını kabul eder, herkesi kesmeden dinleyip duyulduklarını hissettiririm. Aynı empatiyi gecikme stresi yaşayan PO'ya da gösteririm.
-- **İkna Etme (Persuasion):** "Ben karar verdim, böyle
+- **İkna Etme (Persuasion):** "Ben karar verdim, böyle yapılacak" demek yerine, kalan 4 günlük takvim ve ortak Sprint hedefi üzerinden ekibi kendi rızasıyla ortak bir çözüme yönlendiririm.
+- **Farkındalık (Awareness) ve Öngörü (Foresight):** Sorunun sadece teknik bir tercih olmadığını, ekip iletişimini tıkayan bir engele dönüştüğünü erken fark ederim. Karar bugün verilmezse 4 gün sonraki Sprint Review'un riske gireceğini öngörerek süreci zaman kutulu yönetirim.
+- **İyileştirme (Healing) ve Topluluk Oluşturma (Building Community):** İkiye bölünmüş ekipte "kazanan–kaybeden" duygusu oluşmasını engellerim. Karar çıktıktan sonra tüm ekibin tek bir hedef etrafında yeniden birleşmesini ve psikolojik güvenliğin korunmasını sağlarım.
+- **Engelleri Kaldırma (Removing Impediments):** PO'nun sürekli durum sorma baskısını ekip üzerinden alıp koruyucu bir tampon oluşturur, geliştiricilerin yalnızca üretime odaklanabileceği sakin bir ortam açarım.
+
+---
+
+## Genel Değerlendirme
+Kriz anlarında en büyük risk, teknik bir anlaşmazlığın ekip içi güveni zedelemesi ve iletişimin kopmasıdır. Scrum Master bakış açısıyla odaklandığım temel nokta; tartışmayı duygusal zeminden çıkarıp zaman kutulu ve şeffaf bir karar sürecine bağlamak, PO'ya düzenli görünürlük sağlayarak belirsizliği azaltmak ve ekibin 4 gün sonraki Sprint Review'a tek parça halinde odaklanmasını sağlamaktır. 
