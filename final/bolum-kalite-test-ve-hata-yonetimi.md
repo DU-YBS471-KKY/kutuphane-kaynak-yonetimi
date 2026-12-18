@@ -20,24 +20,24 @@ Sprint 2, 3 ve 4'te toplam 108 senaryoyu işi hazırlayan dışında bir üye ko
 
 ## Hata kayıtları
 
-Jira'da beş hata kaydı var. Kayıtları silmedik, çözüm adımlarıyla birlikte duruyor. KKY-27, KKY-28 ve KKY-29 ders kapsamında verilen hata senaryolarıdır. KKY-25 ve KKY-31 kendi kontrollerimizde bulduğumuz farklardır. Hiçbiri çalışan bir uygulamadan alınmış hata değildir.
+Jira'da beş hata kaydı var. Kayıtları silmedik, çözüm adımlarıyla birlikte duruyor. KKY-27, KKY-28 ve KKY-29 ders kapsamında verilen hata senaryolarıdır. KKY-25 ve KKY-31 kendi kontrollerimizde bulundu.
 
 | Kayıt | Sorun | Sorumlu | Çözüm ve kontrol | Kapanış |
 | --- | --- | --- | --- | --- |
-| KKY-25 | US-06'da iade sonrası stok güncellemesini kontrol eden senaryo yoktu. Kübra Sprint 2 kontrolünde F-01 olarak buldu, Jira kaydını ben açtım. | Esat | KS-06-04 senaryosu PR #36 ile eklendi. Kübra onayladı. | 2 Kasım |
+| KKY-25 | US-06'da iade sonrası stok senaryosu eksikti. Kübra'nın Sprint 2'deki F-01 bulgusu, Jira kaydını ben açtım. | Esat | KS-06-04 senaryosu PR #36 ile eklendi. Kübra onayladı. | 2 Kasım |
 | KKY-27 | Kayıtlı kitap adıyla arandığında bulunamıyor. | Esat | Başlıkla arama kuralları ve altı senaryo PR #77 ile eklendi. Kübra 6/6 uyumlu buldu. | 11 Aralık |
 | KKY-28 | Üç kitap sınırı doluyken dördüncü kitap ödünç veriliyor. | Kadir | Ödünç verme anında aktif ödünç sayısının yeniden okunmasını US-11'e ekledim. PR #72 birleşti, Mert 4/4 uyumlu buldu. | 7 Aralık |
 | KKY-29 | İade edilen kitap aktif ödünç listesinde kalıyor. | Mert | İade ve liste kuralları PR #61 ile belgelere işlendi. Kübra 5/5 uyumlu buldu. | 7 Aralık |
-| KKY-31 | Rezerve kitap ödünç verilince müsait sayı azalıyor. Sprint 3 kontrolünde Mert buldu, Kübra doğruladı. | Kadir | US-11 ekranı, işlem sırası ve KS-11-11 PR #59 ile düzeltildi. Kübra PR #60'ta 25/25 uyumlu buldu. | 25 Kasım |
+| KKY-31 | Rezerve kitap ödünç verilince müsait sayı azalıyor. Sprint 3 kontrolünde Mert buldu, Kübra doğruladı. | Kadir | US-11 ekranı, işlem sırası ve KS-11-11 PR #59 ile düzeltildi. Kübra PR #60'ta 25/25 uyumlu buldu. | Çözüm 25 Kasım, Jira 18 Aralık |
 
-Oturumsuz PDF erişimiyle ilgili F-02 farkı Jira kaydı açılmadan PR #30 ile kapandı. KKY-30, KKY-26'nın kopyası olarak açılmıştı. Sprint dışında kapatıldı ve ayrı teslim sayılmadı. Beş hata kaydının hepsi bağımsız kontrol ve PO kabulünden sonra kapandı. KKY-31'in Jira kaydı, düzeltmeden sonra 18 Aralık'ta geriye dönük açıldı. [Jira KKY panosu](https://dagdelen41.atlassian.net/jira/software/c/projects/KKY/boards/2)
+Oturumsuz PDF erişimiyle ilgili F-02 farkı Jira kaydı açılmadan PR #30 ile kapandı. KKY-30 ise KKY-26'nın kopyasıydı ve ayrı teslim sayılmadı. Beş hata kaydının hepsi bağımsız kontrol ve PO kabulünden sonra kapandı. KKY-31'in çözümü ve yeniden kontrolü 25 Kasım'da yapıldı. Jira kaydı 18 Aralık'ta geriye dönük açılıp aynı gün kapatıldı. [Jira KKY panosu](https://dagdelen41.atlassian.net/jira/software/c/projects/KKY/boards/2)
 
 ## Değerlendirme
 
-İyi giden taraf şu oldu. Hiçbir iş bağımsız kontrol ve PO kabulü olmadan Done yapılmadı. Sprint 3'teki stok farkını kapanıştan önce bulduk ve PR #59 ile düzelttik. Sprint 4'teki üç hata kaydı ayrı düzeltme dallarında çözüldü ve kontrolden geçti.
+İyi giden taraf şu oldu. Bağımsız kontrol ve PO kabulü olmadan Done yapılan iş sprint sonunda Done olarak kalmadı. Sprint 3'teki stok farkını kapanıştan önce bulduk ve PR #59 ile düzelttik.
 
-Zorlandığımız taraf, kontrol sonuçlarının dosyaya geç yazılmasıydı. Sprint 4'te Esat'ın US-18–19 ve Kübra'nın KKY-29 gözlemlerini Mert sonradan Jira'dan test dosyalarına aktardı. PR #62 incelemem de 3 Aralık'a kaldı. Sprint 3'teki stok farkının Jira kaydını da geç açtık. Kontrolü yapan kişi sonucu aynı gün test dosyasına, bulunan farkı da aynı gün Jira'ya yazmalı.
+Zorlandığımız taraflardan biri Done kuralının bir kez delinmesiydi. US-18 ve US-19, 5 Aralık'ta bağımsız kontrol ve PO kabulü beklenmeden Done yapıldı. Enes 8 Aralık'ta ikisini Devam Ediyor'a geri aldı. 11 Aralık'ta Esat'ın 4/4 ve 3/3 kontrolü ile Kübra'nın kabulünden sonra Mert ikisini yeniden Done yaptı.
 
-Bütün kontroller belge ve ekran akışı üzerinden yapıldı. Proje devam ederse prototip üzerinde kullanıcı kabul testi yapılmalı. Hata kayıtları da gerçek ekran çıktısıyla desteklenmeli.
+Diğer zorluk, kontrol sonuçlarının dosyaya geç yazılmasıydı. Sprint 4'te Esat'ın US-18–19 ve Kübra'nın KKY-29 gözlemlerini Mert sonradan Jira'dan test dosyalarına aktardı. PR #62 incelemem de 3 Aralık'a kaldı. Sprint 3'teki stok farkının Jira kaydını da geç açtık. Kontrolü yapan kişi sonucu aynı gün test dosyasına, bulunan farkı da aynı gün Jira'ya yazmalı. Proje devam ederse prototip üzerinde kullanıcı kabul testi de yapılmalı.
 
 Kaynaklar: [Sprint 2 Review](https://github.com/DU-YBS471-KKY/kutuphane-kaynak-yonetimi/blob/develop/sprintler/s2/review.md), [Sprint 3 Review](https://github.com/DU-YBS471-KKY/kutuphane-kaynak-yonetimi/blob/develop/sprintler/s3/review.md), [Sprint 4 Review](https://github.com/DU-YBS471-KKY/kutuphane-kaynak-yonetimi/blob/develop/sprintler/s4/review.md), [KKY-28 kontrolü](https://github.com/DU-YBS471-KKY/kutuphane-kaynak-yonetimi/blob/develop/test/kky-28-uc-kitap-siniri-kontrol.md).
