@@ -1,5 +1,5 @@
 # 3. Sprint 3–4 ve konfigürasyon yönetimi
-Mert Seçkin — 15 Aralık 2026
+Mert Seçkin — güncelleme 18 Aralık 2026
 
 ## 3.1 Sprint 3: ödünç süreçleri
 
@@ -27,6 +27,6 @@ Sprint 4 raporu, Review, Daily, Retro, risk/kriz kayıtları ve dokuz ekran gör
 
 15 Aralık’ta Eray’ın #80’de tamamladığı Kriz Simülasyonu #2 yanıtını yeniden inceledim, onaylayıp develop’a birleştirdim. Bu, kapanış sonrası bireysel bir ektir; Sprint 4’ün sekiz işlik sonucuna yeni tamamlanan iş veya SP eklemez. Kurgusal REST/GraphQL senaryosuna verilen yanıtlar gerçek bir teknoloji kararı ya da yapılmış toplantı olarak kaydedilmez. [Eray’ın tamamlanan kriz yanıtı, PR #80](https://github.com/DU-YBS471-KKY/kutuphane-kaynak-yonetimi/pull/80)
 
-15 Aralık kontrolümde develop → main aktarımı #78 hâlâ taslaktı; main aktarımı ve sürüm etiketi Kadir’in takibindedir. Aktarım tamamlanmadan tamamlanmış gibi raporlanmaz. Bu bölüm de ekip incelemesinden sonra ortak final raporuna alınacaktır. US-20 ayrı kapsam kararı bekler; boş Sprint 5 başlatılmamıştır. [Main aktarımı, PR #78](https://github.com/DU-YBS471-KKY/kutuphane-kaynak-yonetimi/pull/78)
+15 Aralık’ta taslak olan develop → main aktarımı #78, Kadir tarafından 16 Aralık 2026’da tamamlandı; aynı gün main üzerinde sprint-4 sürümü yayımlandı. Kapanış arşivi ve #80 katkısı bu sürümde yer alır. Bu final bölümü #82 ile ayrı incelemede izlenir. US-20 kabul edilmiş kapsama dahil değildir; taslağı korunur ve yeni plan bekler. Boş Sprint 5 başlatılmamıştır. [Main aktarımı, PR #78](https://github.com/DU-YBS471-KKY/kutuphane-kaynak-yonetimi/pull/78) · [Sprint 4 sürümü](https://github.com/DU-YBS471-KKY/kutuphane-kaynak-yonetimi/releases/tag/sprint-4)
 
 S1/S2 dosyalarının depoda bulunması ve hocanın erişebilmesi ile dersin resmî teslim kaydı ayrı izlenir. Varsa ayrı yükleme bağlantısını Eray ve Esat netleştirecektir. Sonraki teslimde her işin tek güncel PR’ı, kontrol sonucu, PO kabulü ve pano durumu aynı listede gösterilerek kapanışta tekrar aktarım ihtiyacı azaltılır.
