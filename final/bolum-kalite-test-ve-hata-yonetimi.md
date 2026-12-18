@@ -1,5 +1,5 @@
-# Kalite, kontrol ve hata yönetimi
-Abdülkadir Güneş — 16 Aralık 2026
+# 5. Kalite güvence, test ve bug yönetimi
+Abdülkadir Güneş — 18 Aralık 2026
 
 ## Kalite yaklaşımı
 
@@ -20,7 +20,7 @@ Sprint 2, 3 ve 4'te toplam 108 senaryoyu işi hazırlayan dışında bir üye ko
 
 ## Hata kayıtları
 
-Jira'da dört hata kaydı açıldı. Kayıtları silmedik, çözüm adımlarıyla birlikte duruyor. KKY-27, KKY-28 ve KKY-29 ders kapsamında verilen hata senaryolarıdır. Çalışan bir uygulamadan alınmış hatalar değildir.
+Jira'da beş hata kaydı var. Kayıtları silmedik, çözüm adımlarıyla birlikte duruyor. KKY-27, KKY-28 ve KKY-29 ders kapsamında verilen hata senaryolarıdır. KKY-25 ve KKY-31 kendi kontrollerimizde bulduğumuz farklardır. Hiçbiri çalışan bir uygulamadan alınmış hata değildir.
 
 | Kayıt | Sorun | Sorumlu | Çözüm ve kontrol | Kapanış |
 | --- | --- | --- | --- | --- |
@@ -28,14 +28,15 @@ Jira'da dört hata kaydı açıldı. Kayıtları silmedik, çözüm adımlarıyl
 | KKY-27 | Kayıtlı kitap adıyla arandığında bulunamıyor. | Esat | Başlıkla arama kuralları ve altı senaryo PR #77 ile eklendi. Kübra 6/6 uyumlu buldu. | 11 Aralık |
 | KKY-28 | Üç kitap sınırı doluyken dördüncü kitap ödünç veriliyor. | Kadir | Ödünç verme anında aktif ödünç sayısının yeniden okunmasını US-11'e ekledim. PR #72 birleşti, Mert 4/4 uyumlu buldu. | 7 Aralık |
 | KKY-29 | İade edilen kitap aktif ödünç listesinde kalıyor. | Mert | İade ve liste kuralları PR #61 ile belgelere işlendi. Kübra 5/5 uyumlu buldu. | 7 Aralık |
+| KKY-31 | Rezerve kitap ödünç verilince müsait sayı azalıyor. Sprint 3 kontrolünde Mert buldu, Kübra doğruladı. | Kadir | US-11 ekranı, işlem sırası ve KS-11-11 PR #59 ile düzeltildi. Kübra PR #60'ta 25/25 uyumlu buldu. | 25 Kasım |
 
-Oturumsuz PDF erişimiyle ilgili F-02 farkı Jira kaydı açılmadan PR #30 ile kapandı. KKY-30, KKY-26'nın kopyası olarak açılmıştı. Sprint dışında kapatıldı ve ayrı teslim sayılmadı. Dört hata kaydının hepsi bağımsız kontrol ve PO kabulünden sonra kapandı. [Jira KKY panosu](https://dagdelen41.atlassian.net/jira/software/c/projects/KKY/boards/2)
+Oturumsuz PDF erişimiyle ilgili F-02 farkı Jira kaydı açılmadan PR #30 ile kapandı. KKY-30, KKY-26'nın kopyası olarak açılmıştı. Sprint dışında kapatıldı ve ayrı teslim sayılmadı. Beş hata kaydının hepsi bağımsız kontrol ve PO kabulünden sonra kapandı. KKY-31'in Jira kaydı, düzeltmeden sonra 18 Aralık'ta geriye dönük açıldı. [Jira KKY panosu](https://dagdelen41.atlassian.net/jira/software/c/projects/KKY/boards/2)
 
 ## Değerlendirme
 
 İyi giden taraf şu oldu. Hiçbir iş bağımsız kontrol ve PO kabulü olmadan Done yapılmadı. Sprint 3'teki stok farkını kapanıştan önce bulduk ve PR #59 ile düzelttik. Sprint 4'teki üç hata kaydı ayrı düzeltme dallarında çözüldü ve kontrolden geçti.
 
-Zorlandığımız taraf, kontrol sonuçlarının dosyaya geç yazılmasıydı. Sprint 4'te Esat'ın US-18–19 ve Kübra'nın KKY-29 gözlemlerini Mert sonradan Jira'dan test dosyalarına aktardı. PR #62 incelemem de 3 Aralık'a kaldı. Kontrolü yapan kişi sonucu aynı gün kendi test dosyasına yazmalı.
+Zorlandığımız taraf, kontrol sonuçlarının dosyaya geç yazılmasıydı. Sprint 4'te Esat'ın US-18–19 ve Kübra'nın KKY-29 gözlemlerini Mert sonradan Jira'dan test dosyalarına aktardı. PR #62 incelemem de 3 Aralık'a kaldı. Sprint 3'teki stok farkının Jira kaydını da geç açtık. Kontrolü yapan kişi sonucu aynı gün test dosyasına, bulunan farkı da aynı gün Jira'ya yazmalı.
 
 Bütün kontroller belge ve ekran akışı üzerinden yapıldı. Proje devam ederse prototip üzerinde kullanıcı kabul testi yapılmalı. Hata kayıtları da gerçek ekran çıktısıyla desteklenmeli.
 
