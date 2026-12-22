@@ -19,4 +19,4 @@ Kontrol eden: Abdülkadir Güneş, 22 Aralık 2026. 3/3 senaryo uyumlu. Kontrol�
 
 Örnek Kitap A burada 15, tasarımda 12 ödünç yazıyordu. Bu dosyadaki sayıyı tasarıma göre 12 yaptım.
 
-US-20 Sprint 4 kapsamında değildir. PO kabulü ayrıca kaydedilecektir.
+US-20 Sprint 4 kapsamında değildir.
